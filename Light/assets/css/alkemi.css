@@ -25184,6 +25184,16 @@ footer.st_default_footer_area .st_fotter_menu.text-shhamrock ul li a,
   color: #D6D6D6;
 }
 
+.st_white_color h2 {
+  color: #fff !important;
+}
+
+
+.st_white_color p {
+  color: #fff !important;
+}
+
+
 .st_section_title_icon.bg-icon {
   background-color: rgba(3, 102, 214, 0.1);
   color: #0366D6;
