@@ -23694,6 +23694,10 @@ header.st_header_area .st_default_btn {
   color: #4785a5;
 }
 
+st_menu ul > li a:hover {
+color: #4785a5;
+}
+
 @media only screen and (max-width: 1199.98px) {
   .st_menu ul > li {
     margin: 0 15px;
@@ -23740,7 +23744,7 @@ header.st_header_area .st_default_btn {
 }
 
 .st_menu ul > li ul li a:hover {
-  color: #000000 !important;
+  color: #4785a5 !important;
 }
 
 .st_menu ul > li ul li.st-has-submenu > a::after {
@@ -23857,7 +23861,7 @@ header.sticky-menu.sticky-bg-name {
 header.st_header_area .st_menu.text-hover-gigas ul li a:not(.st_default_btn):hover,
 header.st_header_area .st_menu.text-hover-gigas ul li a:not(.st_default_btn):focus,
 header.st_header_area .st_menu.text-hover-gigas ul li a:not(.st_default_btn):active {
-  color: #ffffff;
+  color: #4785a5;
 }
 
 header.st_header_area .st_menu.text-perison-blue ul li a:not(.st_default_btn) {
