@@ -37,7 +37,7 @@ $(document).ready(function(){
 	  height: 40,
 	  bones: 5,
 	  amplitude: 30,
-	  color: '#ffffff',
+	  color: '#092d4c',
 	  speed: .13
 	});
 
