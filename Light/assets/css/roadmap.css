@@ -110,7 +110,7 @@
 .roadmap-item h6:before, .roadmap-item h6:after { position: absolute; left: 50%; transform: translateX(-50%); content: ''; border-radius: 50%; }
 .roadmap-item h6:before { top: 33px; background: transparent; height: 30px; width: 30px; }
 .roadmap-item h6:after { top: 42px; background: #f2f2f2; height: 12px; width: 12px; }
-.roadmap-done h6:before { background: rgba(112, 106, 173, 0.52); }
+.roadmap-done h6:before { background: rgba(71, 133, 165, 0.43); }
 .roadmap-done h6:after { background: #white; }
 
 
