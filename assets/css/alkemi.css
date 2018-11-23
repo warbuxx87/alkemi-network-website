@@ -255,6 +255,10 @@ h6, .h6 {
 
 }
 
+.st_logo  {
+  max-width: 180px;
+}
+
 .text-strong {
   font-weight: 700;
 }
