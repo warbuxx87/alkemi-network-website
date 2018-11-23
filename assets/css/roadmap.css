@@ -536,7 +536,7 @@
 .accordion-s2 .card { background-color: #fff; border: 2px solid rgba(34, 59, 85, 0.1); margin-bottom: 10px; }
 .accordion-s2 .card.active { border-color: rgb(167, 197, 212); }
 .accordion-s2 .card-header { border: none; background: none; position: relative; padding: 0; }
-.accordion-s2 .card-header h5 { font-size: 1.1em; margin-bottom: 0px !important;}
+.accordion-s2 .card-header h5 { font-size: 1.1em; margin-bottom: 0px}
 .accordion-s2 .card-header a { color: #16a1ff; font-weight: 600; padding: 25px 30px 15px; display: block; margin-top: 0; cursor: pointer; }
 .accordion-s2 .card-header a.collapsed { padding: 25px 30px; color: #000000; }
 .accordion-s2 .card-header a:hover { color: #4785a5 !important; }
