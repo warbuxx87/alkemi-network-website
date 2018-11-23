@@ -543,7 +543,7 @@
 .accordion-s2 .card-body { padding: 0 30px 25px; }
 .accordion-s2 .plus-minus { cursor: pointer; display: block; position: absolute; right: 20px; top: 50%; height: 18px; width: 18px; margin-top: -9px; transition: all .5s ease; }
 .accordion-s2 .plus-minus .ti { position: relative; height: 100%; display: block; font-size: 18px; color: #16a1ff; }
-.accordion-s2 .collapsed .plus-minus { transform: rotate(180deg); }
+.accordion-s2 .collapsed .plus-minus { transform: rotatex(180deg); }
 .accordion-s2 .collapsed .plus-minus .ti { color: rgba(34, 59, 85, 0.5); }
 
 .input-border { width: 100%; line-height: 20px; font-size: .93em; padding: 13px 20px; background: transparent; border-radius: 6px; border: 2px solid rgba(34, 59, 85, 0.15); }
