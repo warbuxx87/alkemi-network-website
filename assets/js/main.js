@@ -34,9 +34,9 @@ $(document).ready(function(){
 
 
 	$('#feel-the-wave-two').wavify({
-	  height: 40,
+	  height: 30,
 	  bones: 5,
-	  amplitude: 30,
+	  amplitude: 25,
 	  color: '#092d4c',
 	  speed: .13
 	});
