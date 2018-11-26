@@ -1,9 +1,6 @@
 (function($) {
 "use strict";
 
-
-/*--------------------------------------------------------------
- Define your own config for saastrend
 ------------------------------------------------------------*/
 SaasTrend.config({
     appearAnimation : true, // Enable disable single page scroll on click
@@ -19,15 +16,8 @@ $(function(){
 ------------------------------------------------------------*/
 
 
+
 }); /*End document ready*/
 
 
 })(jQuery);
-
-
-
-
-
-
-
-    
