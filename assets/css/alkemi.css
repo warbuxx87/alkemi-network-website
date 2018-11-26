@@ -34699,6 +34699,23 @@ ul.st_doc_submenu li .st_doc_submenu li:last-child {
 	transform: translateY(-4px);
 }
 
+
+@media only screen and (max-width: 1024px){
+.footer-subscription-wrapper {
+   padding-bottom: 600px;
+}
+}
+@media only screen and (max-width: 800px){
+.footer-subscription-wrapper {
+   padding-bottom: 450px;
+}
+}
+@media only screen and (max-width: 767.98px){
+.footer-subscription-wrapper {
+   padding-bottom: 960px;
+}
+}
+
 .mauticform_wrapper { margin: 10px auto; }
 .mauticform-innerform {}
 .mauticform-post-success {}
