@@ -34716,6 +34716,18 @@ ul.st_doc_submenu li .st_doc_submenu li:last-child {
 }
 }
 
+@media (min-width: 1281px) {
+
+  .st_single_prom_item.st_single_prom_item_v4 {
+    padding: 55px 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 60px rgba(0, 0, 0, 0.04);
+    height: 100%
+  }
+
+}
+
+
 .mauticform_wrapper { margin: 10px auto; }
 .mauticform-innerform {}
 .mauticform-post-success {}
