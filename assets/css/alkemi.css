@@ -217,7 +217,7 @@ iframe {
 
 h1,
 .h1 {
-  font-size: 3.6rem;
+  font-size: 3.8rem;
   line-height: 1.4em;
   margin-bottom: 20px;
 }
@@ -26026,6 +26026,7 @@ footer.st_default_footer_area .st_fotter_menu.text-shhamrock ul li a,
   line-height: 1.2;
   margin-bottom: 24px;
   color: #000000 !important;
+  letter-spacing: 0.11rem;
 }
 
 .st_banner_content.st_banner_content_v2 h5 {
@@ -34787,7 +34788,7 @@ ul.st_doc_submenu li .st_doc_submenu li:last-child {
 	}
 	.st_fotter_border_bottom_v2{
 		padding: 80px 0 20px;
-		margin-bottom: 10px; 
+		margin-bottom: 10px;
 	}
 	.d-xs-block {
 		display: none !important;
