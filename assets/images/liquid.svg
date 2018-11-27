@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 22.1.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 55 56" style="enable-background:new 0 0 55 56;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:#FFFFFF;stroke:#336796;stroke-width:1.1;}
+	.st1{fill:url(#Oval_1_);}
+	.st2{fill:#FFFFFF;stroke:#336796;stroke-width:2;stroke-linecap:square;}
+	.st3{fill:#FFFFFF;stroke:#336796;stroke-width:2;}
+	.st4{fill:#2B5B87;}
+</style>
+<title>img_alkemi_liquidity</title>
+<desc>Created with Sketch.</desc>
+<g id="Page-1">
+	<g id="img_alkemi_liquidity" transform="translate(0.000000, 2.000000)">
+		<ellipse id="Oval-Copy-71" class="st0" cx="27.5" cy="42.4" rx="27" ry="11.1"/>
+		<ellipse id="Oval-Copy-17" class="st0" cx="27.5" cy="41.8" rx="22.5" ry="8.3"/>
+		
+			<linearGradient id="Oval_1_" gradientUnits="userSpaceOnUse" x1="-906.3246" y1="524.4918" x2="-905.3255" y2="524.5327" gradientTransform="matrix(36.3 0 0 -12.1702 32909.5 6424.7021)">
+			<stop  offset="0" style="stop-color:#D4F0FF"/>
+			<stop  offset="1" style="stop-color:#4785A5"/>
+		</linearGradient>
+		<ellipse id="Oval" class="st1" cx="28" cy="41.3" rx="18.1" ry="6.1"/>
+		<path id="Path-39" class="st2" d="M27.8,0c-7.6,13.1-11.3,22.4-11.3,27.9c0,8.2,5.7,11.8,11.3,11.6c5.7-0.2,11.3-4.2,11.3-11.6
+			C39.1,22.9,35.4,13.6,27.8,0z"/>
+		<ellipse id="Oval-Copy-61" class="st3" cx="34.7" cy="12.7" rx="2.8" ry="2.8"/>
+		<ellipse id="Oval-Copy-70" class="st4" cx="18.4" cy="22.4" rx="5.4" ry="5.4"/>
+	</g>
+</g>
+</svg>
