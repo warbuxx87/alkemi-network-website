@@ -24942,12 +24942,6 @@ footer.st_default_footer_area .st_fotter_menu.text-shhamrock ul li a,
   padding: 100px 0 300px;
 }
 
-@media only screen and (max-width: 767.98px) {
-  .footer-subscription-wrapper {
-    padding-bottom: 230px;
-  }
-}
-
 .footer-subscription-wrapper .st_footer_subscriber {
   background-color: #fff;
   display: flex;
@@ -32479,6 +32473,10 @@ ul.st-pricing-list.st-bounce-invert ul.st-pricing-wrapper .is-selected {
     justify-content: left;
     text-align: left;
   }
+   .st_client_waraper_center {
+    justify-content: center;
+    text-align: center;
+  }
   .st_client_waraper .st_client_item {
     flex: 0 0 33%;
   }
@@ -34443,7 +34441,7 @@ ul.st_doc_submenu li .st_doc_submenu li:last-child {
 }
 
 
-.no-touchevents .awsm-popup-grid.style-1 li figure:hover figcaption,
+.awsm-popup-grid.style-1 li figure:hover figcaption,
 .awsm-popup-grid.style-1 figure.cs-hover figcaption {
 	transform: scale(1);
 	-webkit-transform: scale(1);
@@ -34702,7 +34700,7 @@ ul.st_doc_submenu li .st_doc_submenu li:last-child {
 
 @media only screen and (max-width: 1024px){
 .footer-subscription-wrapper {
-   padding-bottom: 600px;
+	padding-bottom: 475px;
 }
 }
 @media only screen and (max-width: 800px){
@@ -34712,7 +34710,7 @@ ul.st_doc_submenu li .st_doc_submenu li:last-child {
 }
 @media only screen and (max-width: 767.98px){
 .footer-subscription-wrapper {
-   padding-bottom: 960px;
+   padding-bottom: 850px;
 }
 }
 
@@ -34757,4 +34755,48 @@ ul.st_doc_submenu li .st_doc_submenu li:last-child {
     margin: 0 auto;
     height: 100%;
     position: relative;
+}
+
+@media only screen and (max-width: 481px){
+	.awsm-popup-grid.style-1 figcaption {
+		position: absolute;
+		left: 0;
+		right: 0;
+		top: 0;
+		bottom: 0;
+		padding: 0;
+		background: rgba(35, 35, 35, 0.8);
+		color: #fff;
+		text-align: center;
+		opacity: 0;
+		-webkit-backface-visibility: hidden;
+		-moz-backface-visibility: hidden;
+		backface-visibility: hidden;
+		transform: scale(0.6);
+		-webkit-transform: scale(0.6);
+		-moz-transform: scale(0.6);
+		-webkit-transition: -webkit-transform 0.6s, opacity 0.3s;
+		-moz-transition: -moz-transform 0.6s, opacity 0.3s;
+		transition: transform 0.6s, opacity 0.3s;
+		font-size: 0;
+	}
+	#team .grid > li {
+		width: 50%;
+		padding: 0 7px;
+		margin-bottom: 15px;
+	}
+	.st_fotter_border_bottom_v2{
+		padding: 80px 0 20px;
+		margin-bottom: 10px; 
+	}
+	.d-xs-block {
+		display: none !important;
+	}
+	.tab-custom-s3 .nav-tabs .nav-link{
+		padding: 10px 10px;
+		font-size: 14px;
+	}
+	.m-b-0-mobile{
+		margin-bottom:0!important;
+	}
 }
