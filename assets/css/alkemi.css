@@ -27626,10 +27626,7 @@ img.feature-force-large-thumb {
 }
 
 @media only screen and (max-width: 767.98px) {
-  .st_default_content {
-    -ms-word-break: normal;
-    word-break: normal;
-  }
+
   .st_default_content h2 {
     font-size: 25px;
     font-size: 1.5625rem;
