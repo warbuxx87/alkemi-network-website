@@ -27505,8 +27505,6 @@ img.feature-force-large-thumb {
 *
 * ------------------------------------------------------------------------- */
 .st_default_content {
-  -ms-word-break: break-all;
-  word-break: break-all;
 }
 
 .st_default_content h2 {
