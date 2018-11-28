@@ -676,7 +676,7 @@ a { outline: 0; transition: all 0.5s; color: #46bdf4; }
 .io-lungwort .tab-custom-s3 .nav-tabs .nav-link { background: transparent; color: #fff; }
 .io-lungwort .tab-custom-s3 .nav-tabs .nav-link.active { color: #08bcf0; background: rgba(8, 188, 240, 0.1); }
 .io-lungwort .accordion-s2 .card { background-color: #3e2bc5; border: 2px solid rgba(135, 119, 254, 0.7); margin-bottom: 10px; }
-.io-lungwort .accordion-s2 .card.active { border-color: rgba(8, 188, 240, 0.6); }
+.io-lungwort .accordion-s2 .card.active { border-color: rgba(71, 133, 165, 0.72); }
 .io-lungwort .accordion-s2 .card-header a { color: #08bcf0; }
 .io-lungwort .accordion-s2 .card-header a.collapsed { color: #000000; }
 .io-lungwort .accordion-s2 .card-header a:hover { color: #4785a5 !important; }
