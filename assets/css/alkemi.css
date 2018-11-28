@@ -34488,8 +34488,13 @@ ul.st_doc_submenu li .st_doc_submenu li:last-child {
 	top: 0;
 	z-index: 1;
 	padding: 30px 0;
-	font-size: 0;
+  font-size: 0;
 }
+
+.sub-head h2 {
+  font-size: 20px !important;
+}
+
 .style-1 .awsm-popup-open.awsm-popup-item{
 	z-index: 2;
 }
@@ -34729,6 +34734,7 @@ ul.st_doc_submenu li .st_doc_submenu li:last-child {
 
 
 .mauticform_wrapper { margin: 10px auto; }
+.mauticform_wrapper_sub { margin: 10px auto; width: 350px; }
 .mauticform-innerform {}
 .mauticform-post-success {}
 .mauticform-name { font-weight: bold; font-size: 1.5em; margin-bottom: 3px; }
@@ -34753,7 +34759,7 @@ ul.st_doc_submenu li .st_doc_submenu li:last-child {
 .mauticform-button-wrapper .mauticform-button.btn-default[disabled], .mauticform-pagebreak-wrapper .mauticform-pagebreak.btn-default[disabled] { background-color: #ffffff; border-color: #dddddd; opacity: 0.75; cursor: not-allowed; }
 .mauticform-pagebreak-wrapper .mauticform-button-wrapper {  display: inline; }
 .awsm-popup-items-sub {
-    max-width: 350px;
+    max-width: 449px;
     margin: 0 auto;
     height: 100%;
     position: relative;
