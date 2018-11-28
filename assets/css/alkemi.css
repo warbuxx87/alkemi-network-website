@@ -34397,7 +34397,7 @@ ul.st_doc_submenu li .st_doc_submenu li:last-child {
 .wave + .wave { z-index: 2;}
 
 .height-80vh {
-    height: 80vh;
+    height: 85vh;
     min-height: 700px;
     max-height: 1200px;
     padding-right: 0px;
