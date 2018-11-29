@@ -683,12 +683,12 @@
                       <span class="mauticform-errormsg" style="display: none;">This is required.</span> </div>
                   </div>
                   <div class="col-xs-12 col-sm-6 col-lg-6">
-                    <div id="mauticform_alkemigrowth_reason" class="mauticform-row mauticform-select mauticform-field-4">
-                      <select id="mauticform_input_alkemigrowth_reason" name="mauticform[reason]" value="Reason for contact" class="mauticform-selectbox form-control">
-                        <option value="inquiry">General Inquiry</option>
-                        <option value="Investment">Investment</option>
-                      </select>
-                      <span class="mauticform-errormsg" style="display: none;"></span> </div>
+                    <div id="mauticform_alkemigrowth_reason" data-validate="reason" data-validation-type="select" class="mauticform-row mauticform-select mauticform-field-4 mauticform-required">
+                        <select id="mauticform_input_alkemigrowth_reason" name="mauticform[reason]" value="Reason for contact" class="mauticform-selectbox">
+                            <option value="">How can we help you?</option>                    <option value="inquiry">General Inquiry</option>                    <option value="Investment">Investment</option>
+                        </select>
+                        <span class="mauticform-errormsg" style="display: none;">This is required.</span>
+                    </div>
                   </div>
                   <div class="col-xs-12 col-sm-12 col-lg-12">
                     <div id="mauticform_alkemigrowth_f_message" class="mauticform-row mauticform-text mauticform-field-5">
