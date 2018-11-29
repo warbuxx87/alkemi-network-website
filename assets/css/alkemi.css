@@ -27528,8 +27528,7 @@ img.feature-force-large-thumb {
 }
 
 .st_default_content p {
-  line-height: 2;
-  margin-bottom: 30px;
+  line-height: 1.6;  margin-bottom: 30px;
 }
 
 @media only screen and (max-width: 991.98px) {
