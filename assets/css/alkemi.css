@@ -34486,7 +34486,12 @@ ul.st_doc_submenu li .st_doc_submenu li:last-child {
 }
 
 .sub-head h2 {
-  font-size: 20px !important;
+  font-size: 2.2rem !important;
+  font-weight: 600;
+}
+
+.sub-head h5 {
+  font-size: 16px !important;
 }
 
 .style-1 .awsm-popup-open.awsm-popup-item{
