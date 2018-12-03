@@ -52,7 +52,7 @@ Last change:    11.11.2018
 *
 * ------------------------------------------------------------------------- */
 body {
-  font-size: 15px;
+  font-size: 0.955rem;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -3931,7 +3931,7 @@ header.sticky-menu.sticky-white-alpha-bg {
 }
 
 .bg-polar2 {
-  background-color: #f4faff !important;
+  background-color: #f8fcff !important;
 }
 
 
