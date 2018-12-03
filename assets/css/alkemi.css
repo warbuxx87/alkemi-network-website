@@ -25312,7 +25312,7 @@ footer.st_default_footer_area .st_fotter_menu.text-shhamrock ul li a,
 }
 
 .st_banner_area .st_banner_waraper {
-  margin-top: 5px;
+  margin-top: 15px;
   width: 100%;
 }
 
@@ -34822,6 +34822,6 @@ ul.st_doc_submenu li .st_doc_submenu li:last-child {
 }
 
 .banner img {
-   padding-left: 80px;
+   padding-left: 85px;
    padding-top: 35px;
 }
