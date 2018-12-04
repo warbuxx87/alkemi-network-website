@@ -52,7 +52,7 @@ Last change:    11.11.2018
 *
 * ------------------------------------------------------------------------- */
 body {
-  font-size: 0.955rem;
+  font-size: 0.995rem;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -217,7 +217,7 @@ iframe {
 
 h1,
 .h1 {
-  font-size: 4rem;
+  font-size: 3.8rem;
   line-height: 1.4em;
   margin-bottom: 20px;
 }
@@ -232,8 +232,8 @@ h2,
 
 h3,
 .h3 {
-  font-size: 18px;
-  font-size: 1.125rem;
+  font-size: 19px;
+  font-size: 1.2rem;
 }
 
 h4,
@@ -26323,8 +26323,8 @@ footer.st_default_footer_area .st_fotter_menu.text-shhamrock ul li a,
 }
 
 .st_single_prom_item .st_promo_content p {
-  font-size: 15px;
-  line-height: 1.4;
+  font-size: .995rem;
+  line-height: 1.6;
   color: #484545;
 }
 
