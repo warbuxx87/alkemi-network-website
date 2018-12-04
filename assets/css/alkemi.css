@@ -34830,3 +34830,9 @@ ul.st_doc_submenu li .st_doc_submenu li:last-child {
    padding-left: 100px;
    padding-top: 35px;
 }
+
+.bannimg {
+  margin-right: -60px;
+  margin-top: 120px;
+  max-width: 99% !important;
+}
