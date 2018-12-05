@@ -34859,7 +34859,7 @@ ul.st_doc_submenu li .st_doc_submenu li:last-child {
   /* centers the loading animation horizontally one the screen */
   top: 50%;
   /* centers the loading animation vertically one the screen */
-  background-image: url(https://alkemi.network/assets/images/load.gif);
+  background-image: url(https://alkemi.network/assets/images/load.svg);
   /* path to your loading animation */
   background-repeat: no-repeat;
   background-position: center;
