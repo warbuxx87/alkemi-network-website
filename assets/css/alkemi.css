@@ -34873,3 +34873,16 @@ ul.st_doc_submenu li .st_doc_submenu li:last-child {
 #faqs {
   display: none;
 }
+
+ .popover-header {
+   color: #4785a5;
+   background-color: #eaf5fa;
+   text-align: center;
+   font-weight: 600;
+   padding: .5rem .75rem;
+ }
+
+ .popover-body {
+    padding: .5rem 1rem;
+    color: #212529;
+}

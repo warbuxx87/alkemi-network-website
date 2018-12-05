@@ -24,6 +24,10 @@
 <link rel="stylesheet" type="text/css" href="assets/css/roadmap.css">
 <link rel="stylesheet" type="text/css" href="assets/css/plugins.min.css?v=1.0">
 <link rel="stylesheet" type="text/css" href="assets/css/alkemi.css?v=1.0.3">
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.6/umd/popper.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta.3/js/bootstrap.min.js"></script>
+</head>
 </head><div id="preloader">
   <div id="status">&nbsp;</div>
 </div>
@@ -66,7 +70,10 @@
 
 
 Alkemi’s on-chain liquidity protocol is a non-custodial solution for stakeholders to earn incentives on their idle crypto assets, providing the infrastructure required for the internet of value.</h5>
-            <a class="st_default_btn st_btn_medium_shadow wow fadeInUp" data-wow-delay="0.3s" target="_blank" href="https://github.com/project-alkemi/white-paper">VIEW WHITEPAPER</a>
+<button type="button" id="btn-popover" class="st_default_btn st_btn_medium_shadow wow fadeInUp " data-toggle="popover" data-placement="top" title="COMING SOON"
+ data-content="We are still working on our new whitepaper version and we hope to have this live in the near future">VIEW WHITEPAPER
+</button>
+
             <a class="st_default_btn st_transparent wow fadeInUp awsm-popup-trigger" data-wow-delay="0.5s" href="#subscribe" id="tigger-01-awsm01356001">KEEP NOTIFIED</a>
           </div>
         </div>
@@ -795,6 +802,11 @@ This reliably accelerates settlement times and lowers transaction costs.</p>
   </div>
   </footer>
   </body>
+  <script>
+$('#btn-popover').popover({
+  trigger: 'focus'
+})
+</script>
   <script type="text/javascript">
   if (typeof MauticSDKLoaded == 'undefined') {
     var MauticSDKLoaded = true;
