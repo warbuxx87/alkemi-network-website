@@ -224,7 +224,7 @@ h1,
 
 h2,
 .h2 {
-  font-size: 2.4em;
+  font-size: 2.3em;
   line-height: 1.2;
   margin-bottom: 25px;
   font-weight: 600;
@@ -25152,13 +25152,13 @@ footer.st_default_footer_area .st_fotter_menu.text-shhamrock ul li a,
 
 .st_section_heding_title h2 {
   font-size: 34px;
-  font-size: 2.125rem;
+  font-size: 2.3rem;
 }
 
 @media only screen and (max-width: 767.98px) {
   .st_section_heding_title h2 {
     font-size: 22px;
-    font-size: 1.375rem;
+    font-size: 1.5rem;
   }
 }
 
