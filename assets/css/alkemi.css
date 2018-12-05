@@ -34878,8 +34878,9 @@ ul.st_doc_submenu li .st_doc_submenu li:last-child {
    color: #ffffff;
    background-color: #4785a5;
    text-align: center;
-   font-weight: 600;
-   padding: .5rem .75rem;
+   font-weight: 400;
+   padding: .5rem .4rem;
+   font-size: 15px !important;
  }
 
  .popover-body {
