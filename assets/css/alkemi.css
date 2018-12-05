@@ -34493,6 +34493,7 @@ ul.st_doc_submenu li .st_doc_submenu li:last-child {
 .sub-head h2 {
   font-size: 2.2rem !important;
   font-weight: 600;
+  color: #4785a5 !important;
 }
 
 .sub-head h5 {
@@ -34590,8 +34591,8 @@ ul.st_doc_submenu li .st_doc_submenu li:last-child {
 
 .style-1 .awsm-popup-close {
 	position: absolute;
-	width: 25px;
-	height: 25px;
+	width: 35px;
+	height: 35px;
 	top: 15px;
 	right: 15px;
 	cursor: pointer;
