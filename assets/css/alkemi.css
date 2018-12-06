@@ -34867,6 +34867,12 @@ h1, .h1 {
     line-height: 1.4em;
     margin-bottom: 20px;
 }
+.st_single_prom_item.st_single_prom_item_v4 {
+    padding: 55px 30px;
+    border-radius: 20px;
+    height: 100%;
+    box-shadow: 0 10px 60px rgba(0, 0, 0, 0.04);
+ }
 }
 
 .banner img {
