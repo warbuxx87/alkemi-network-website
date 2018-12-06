@@ -34862,6 +34862,11 @@ ul.st_doc_submenu li .st_doc_submenu li:last-child {
     padding-right: 0px;
     margin-bottom: 50px;
 }
+h1, .h1 {
+    font-size: 3.65rem;
+    line-height: 1.4em;
+    margin-bottom: 20px;
+}
 }
 
 .banner img {
