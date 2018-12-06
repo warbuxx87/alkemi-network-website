@@ -34837,6 +34837,33 @@ ul.st_doc_submenu li .st_doc_submenu li:last-child {
 	}
 }
 
+@media (max-width:1500px) and (min-width:1150px) {
+  .st_banner_sidebar {
+  position: relative;
+  z-index: 1;
+  margin-right: -90px;
+ }
+
+.st_banner_content.st_banner_content_v2 h5 {
+    font-weight: 400;
+    line-height: 1.5;
+    margin-bottom: 44px;
+    color: #000000 !important;
+    font-size: 1.1em;
+}
+.st_banner_area .st_banner_waraper {
+    margin-top: 35px;
+    width: 100%;
+}
+.height-80vh {
+    height: 70vh;
+    min-height: 650px;
+    max-height: 1200px;
+    padding-right: 0px;
+    margin-bottom: 50px;
+}
+}
+
 .banner img {
    padding-left: 100px;
    padding-top: 35px;
