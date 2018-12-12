@@ -24,6 +24,9 @@
 <link rel="stylesheet" type="text/css" href="assets/css/roadmap.css">
 <link rel="stylesheet" type="text/css" href="assets/css/plugins.min.css?v=1.0">
 <link rel="stylesheet" type="text/css" href="assets/css/alkemi.css?v=1.0.3">
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.6/umd/popper.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta.3/js/bootstrap.min.js"></script>
 </head><div id="preloader">
   <div id="status">&nbsp;</div>
 </div>
@@ -66,7 +69,9 @@
 
 
 Alkemi’s on-chain liquidity protocol is a non-custodial solution for stakeholders to earn incentives on their idle crypto assets, providing the infrastructure required for the internet of value.</h5>
-            <a class="st_default_btn st_btn_medium_shadow wow fadeInUp" data-wow-delay="0.3s" target="_blank" href="https://github.com/project-alkemi/white-paper">VIEW WHITEPAPER</a>
+<button type="button" id="btn-popover" class="st_default_btn st_btn_medium_shadow wow fadeInUp " data-toggle="popover" data-placement="top" title="COMING SOON" data-content="We are currently working on our new Whitepaper version and will be available soon">VIEW WHITEPAPER
+</button>
+
             <a class="st_default_btn st_transparent wow fadeInUp awsm-popup-trigger" data-wow-delay="0.5s" href="#subscribe" id="tigger-01-awsm01356001">KEEP NOTIFIED</a>
           </div>
         </div>
@@ -727,36 +732,41 @@ This reliably accelerates settlement times and lowers transaction costs.</p>
   </div>
   </footer>
   </body>
+  <script>
+      $('#btn-popover').popover({
+          trigger: 'focus'
+      })
+  </script>
   <script type="text/javascript">
-  if (typeof MauticSDKLoaded == 'undefined') {
-    var MauticSDKLoaded = true;
-    var head            = document.getElementsByTagName('head')[0];
-    var script          = document.createElement('script');
-    script.type         = 'text/javascript';
-    script.src          = 'https://inbound.alkemi.tech/index.php/media/js/mautic-form.js';
-    script.onload       = function() {
-      MauticSDK.onLoad();
-    };
-    head.appendChild(script);
-    var MauticDomain = 'https://inbound.alkemi.tech/index.php';
-    var MauticLang   = {
-      'submittingMessage': "Please wait..."
-    }
-  }
+      if (typeof MauticSDKLoaded == 'undefined') {
+          var MauticSDKLoaded = true;
+          var head = document.getElementsByTagName('head')[0];
+          var script = document.createElement('script');
+          script.type = 'text/javascript';
+          script.src = 'https://inbound.alkemi.tech/index.php/media/js/mautic-form.js';
+          script.onload = function() {
+              MauticSDK.onLoad();
+          };
+          head.appendChild(script);
+          var MauticDomain = 'https://inbound.alkemi.tech/index.php';
+          var MauticLang = {
+              'submittingMessage': "Please wait..."
+          }
+      }
   </script>
   <script src="assets/js/jquery.min.js"></script>
   <script src="assets/js/awsm.modals.js"></script>
   <script type="text/javascript">
-  $(function() {
-      AwsmModel.init();
-      if( Modernizr.touchevents ) {
-          $('ul.grid > li > figure').on('touchend', function(e) {
-             if($(e.target).is('ul.grid > li > figure a') || $(e.target).is('ul.grid > li > figure a *')) return;
-              e.preventDefault();
-              $(this).toggleClass('cs-hover');
-          });
-      }
-  });
+      $(function() {
+          AwsmModel.init();
+          if (Modernizr.touchevents) {
+              $('ul.grid > li > figure').on('touchend', function(e) {
+                  if ($(e.target).is('ul.grid > li > figure a') || $(e.target).is('ul.grid > li > figure a *')) return;
+                  e.preventDefault();
+                  $(this).toggleClass('cs-hover');
+              });
+          }
+      });
   </script>
   <script src="assets/js/jquery.bundle.js"></script>
   <script src="assets/js/script.js"></script>
@@ -767,4 +777,5 @@ This reliably accelerates settlement times and lowers transaction costs.</p>
   <script src="assets/js/jquery.wavify.js"></script>
   <script src="assets/js/main.js"></script>
   <script src="assets/js/team.js"></script>
+
   </html>
