@@ -24976,7 +24976,7 @@ footer.st_default_footer_area .st_fotter_menu.text-shhamrock ul li a,
 
 @media only screen and (max-width: 767.98px) {
   .footer-subscription-wrapper .st_footer_subscriber {
-    padding: 75px 40px;
+    padding: 40px 40px;
     top: calc(100% + 80px);
   }
 }
@@ -34932,4 +34932,91 @@ h1, .h1 {
  .popover-body {
     padding: .5rem 1rem;
     color: #212529;
+}
+
+
+.form-columns-2 {
+    max-width: 1200px !important;
+}
+
+.hs-form-required {
+    display: none;
+}
+
+
+.hs-form select {
+    background-color: #F5F9FD;
+    width: 100%;
+    height: 60px;
+    border: none;
+    border: 1px solid rgba(30, 67, 221, 0.09);
+        padding: 14px 25px;
+    font-size: 1rem;
+    border-radius: 3px;
+    box-shadow: 0 3px 30px rgba(0, 0, 0, 0.02);
+    -webkit-transition: all 0.4s ease 0s;
+    -ms-transition: all 0.4s ease 0s;
+    -moz-transition: all 0.4s ease 0s;
+    -o-transition: all 0.4s ease 0s;
+    transition: all 0.4s ease 0s;
+}
+
+.hs-form-required {
+    display: none;
+}
+
+.hs-button.primary.large {
+    color: #ffffff;
+    background-color: #4785a5;
+    border-radius: 90px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.995rem;
+}
+
+.hs-form textarea {
+    height: 150px;
+    width: 100% !important;
+}
+
+.form-columns-1 {
+    max-width: 1200px !important;
+}
+
+.form-columns-3 {
+    max-width: 1200px !important;
+}
+
+.mauticform_wrapper {
+    margin-top: 0px !important;
+}
+
+#label {
+    display: none;
+}
+
+.hs_submit.hs-submit {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.submitted-message {
+    text-align: center;
+}
+
+.submitted-message {
+    font-size: 16px !important;
+    font-family: "Open Sans", sans-serif;
+    font-weight: 500;
+    color: #4785a5;
+}
+
+@media only screen and (max-width: 575.98px) {
+.hs_phone {
+    display: none;
+}
+
+.hs_company {
+    display: none;
+}
 }
