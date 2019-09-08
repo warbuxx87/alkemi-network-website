@@ -1,37 +1,49 @@
-# This is a sample build configuration for Docker.
-# Check our guides at https://confluence.atlassian.com/x/O1toN for more examples.
-# Only use spaces to indent your .yml configuration.
-# -----
-# You can specify a custom docker image from Docker Hub as your build environment.
-image: atlassian/default-image:2
+image:                               atlassian/default-image:2
 
 pipelines:
   default:
     - step:
-        services:
-          - docker
-        script: # Modify the commands below to build your repository.
-          # Set $DOCKER_HUB_USERNAME and $DOCKER_HUB_PASSWORD as environment variables in repository settings
-          - export IMAGE_NAME=your-Dockerhub-account/your-docker-image-name:$BITBUCKET_COMMIT
-
-          # build the Docker image (this will use the Dockerfile in the root of the repo)
-          - docker build -t $IMAGE_NAME .
-          # authenticate with the Docker Hub registry
-          - docker login --username $DOCKER_HUB_USERNAME --password $DOCKER_HUB_PASSWORD
-          # push the new Docker image to the Docker registry
-          - docker push $IMAGE_NAME
-          
-          - pipe: atlassian/aws-elasticbeanstalk-deploy:0.3.1
+        name:                        "Build and Test"
+        script:
+          - echo "Build, Upload and Test!"
+          - zip application.zip Dockerfile
+          - pipe:                    atlassian/aws-elasticbeanstalk-deploy:0.2.3
             variables:
-              AWS_ACCESS_KEY_ID: '<string>'
-              AWS_SECRET_ACCESS_KEY: '<string>'
-              AWS_DEFAULT_REGION: '<string>'
-              APPLICATION_NAME: '<string>'
-              ENVIRONMENT_NAME: '<string>'
-              ZIP_FILE: '<string>'
-              # S3_BUCKET: '<string>' # Optional.
-              # VERSION_LABEL: '<string>' # Optional.
-              # WAIT: '<boolean>' # Optional.
-              # WAIT_INTERVAL: '<integer>' # Optional.
-              # DEBUG: '<boolean>' # Optional.
-
+              AWS_ACCESS_KEY_ID:     $AWS_ACCESS_KEY_ID
+              AWS_SECRET_ACCESS_KEY: $AWS_SECRET_ACCESS_KEY
+              AWS_DEFAULT_REGION:    $AWS_DEFAULT_REGION
+              APPLICATION_NAME:      'alkemi.network'
+              COMMAND:               'upload-only'
+              ZIP_FILE:              'application.zip'
+              VERSION_LABEL:         'deploy-$BITBUCKET_BUILD_NUMBER-multiple'
+    - step:
+        name:                        "Deploy to Staging"
+        deployment:                  master
+        script:
+        - echo "Deployment!"
+        - pipe:                      atlassian/aws-elasticbeanstalk-deploy:0.2.3
+          variables:
+            AWS_ACCESS_KEY_ID:       $AWS_ACCESS_KEY_ID
+            AWS_SECRET_ACCESS_KEY:   $AWS_SECRET_ACCESS_KEY
+            AWS_DEFAULT_REGION:      $AWS_DEFAULT_REGION
+            APPLICATION_NAME:        'alkemi.network'
+            COMMAND:                 'deploy-only'
+            VERSION_LABEL:           'deploy-$BITBUCKET_BUILD_NUMBER-multiple'
+            ENVIRONMENT_NAME:        'staging'
+            WAIT:                    'true'
+    - step:
+        name:                        "Deploy to Production"
+        deployment:                  production
+        trigger:                     manual
+        script:
+          - echo "Deployment to Production!"
+          - pipe:                    atlassian/aws-elasticbeanstalk-deploy:0.2.3
+            variables:
+              AWS_ACCESS_KEY_ID:     $AWS_ACCESS_KEY_ID
+              AWS_SECRET_ACCESS_KEY: $AWS_SECRET_ACCESS_KEY
+              AWS_DEFAULT_REGION:    $AWS_DEFAULT_REGION
+              APPLICATION_NAME:      'alkemi.network'
+              COMMAND:               'deploy-only'
+              VERSION_LABEL:         'deploy-$BITBUCKET_BUILD_NUMBER-multiple'
+              ENVIRONMENT_NAME:      'production'
+              WAIT:                  'true'
