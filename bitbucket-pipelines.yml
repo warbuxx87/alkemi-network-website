@@ -18,7 +18,7 @@ pipelines:
               VERSION_LABEL:         'deploy-$BITBUCKET_BUILD_NUMBER-multiple'
     - step:
         name:                        "Deploy to Staging"
-        deployment:                  master
+        deployment:                  staging
         script:
         - echo "Deployment!"
         - pipe:                      atlassian/aws-elasticbeanstalk-deploy:0.2.3
