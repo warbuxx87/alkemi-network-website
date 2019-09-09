@@ -7,7 +7,7 @@ pipelines:
         script:
           - echo "Build, Upload and Test!"
           - dir="assets"
-          - zip -r application.zip Dockerfile nginx.conf index.html $dir
+          - zip -r application.zip Dockerfile index.html $dir
           - pipe:                    atlassian/aws-elasticbeanstalk-deploy:0.2.3
             variables:
               AWS_ACCESS_KEY_ID:     $AWS_ACCESS_KEY_ID
