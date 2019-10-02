@@ -249,7 +249,7 @@ h5,
 
 h6, .h6 {
   font-size: 1rem;
-  color: #4785a5 !important;
+  color: #4d94b9 !important;
   font-weight: 600;
   letter-spacing: 1px;
 
@@ -25152,7 +25152,7 @@ footer.st_default_footer_area .st_fotter_menu.text-shhamrock ul li a,
 
 .st_section_heding_title h2 {
   font-size: 34px;
-  font-size: 2.3rem;
+  font-size: 2.6rem;
 }
 
 @media only screen and (max-width: 767.98px) {
@@ -34407,15 +34407,16 @@ ul.st_doc_submenu li .st_doc_submenu li:last-child {
 
 .awsm-popup-grid.style-1 figcaption {
 	position: absolute;
-	left: 25px;
-	right: 25px;
-	top: 25px;
-	bottom: 25px;
-	padding: 20px;
+	left: 12px;
+	right: 12px;
+	top: 12px;
+	bottom: 12px;
+	padding: 12px;
 	background: rgba(35, 35, 35, 0.8);
 	color: #fff;
 	text-align: center;
 	opacity: 0;
+  line-height: 1;
 	-webkit-backface-visibility: hidden;
 	-moz-backface-visibility: hidden;
 	backface-visibility: hidden;
@@ -34801,6 +34802,7 @@ ul.st_doc_submenu li .st_doc_submenu li:last-child {
 		top: 0;
 		bottom: 0;
 		padding: 0;
+    line-height: 1;
 		background: rgba(35, 35, 35, 0.8);
 		color: #fff;
 		text-align: center;
@@ -34916,9 +34918,6 @@ h1, .h1 {
   /* is width and height divided by two */
 }
 
-#faqs {
-  display: none;
-}
 
  .popover-header {
    color: #ffffff;
@@ -35021,3 +35020,10 @@ h1, .h1 {
 }
 }
 
+.st_section_heding_title_40 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+#faqs {
+  display: none;
+}

@@ -105,7 +105,7 @@ a { outline: 0; transition: all 0.5s; color: #46bdf4; }
 .roadmap-carousel:after { right: 0; }
 .roadmap-carousel-container { position: relative; }
 .roadmap-carousel-container:before { position: absolute; height: 2px; width: 100%; content: ''; left: 0; top: 47px; background: #ffffff; }
-.roadmap-item { text-align: center; position: relative; padding: 0 20px; margin-bottom: 30px; color: white;}
+.roadmap-item { text-align: center; position: relative; padding: 0 15px; margin-bottom: 30px; color: white;}
 .roadmap-item:after { position: absolute; top: 83px; left: 50%; content: ''; transform: translateX(-50%); height: 60px; width: 2px; background: rgba(132, 132, 164, 0.3); }
 .roadmap-item h6 { text-transform: uppercase; color: #8484a4; position: relative; padding-bottom: 120px; }
 .roadmap-item h6:before, .roadmap-item h6:after { position: absolute; left: 50%; transform: translateX(-50%); content: ''; border-radius: 50%; }
