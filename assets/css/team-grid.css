@@ -163,6 +163,6 @@ figcaption p{
 
 @media (max-width:678px){
 	.grid > li{
-		width: 100%;
+		width: 50%;
 	}
 }
