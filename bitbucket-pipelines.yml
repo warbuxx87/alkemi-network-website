@@ -6,7 +6,7 @@ pipelines:
         name:                        "Build and Test"
         script:
           - echo "Build, Upload and Test!"
-          - zip -r application.zip Dockerfile index.html assets press nginx.conf
+          - zip -r application.zip Dockerfile index.html assets press
           - pipe:                    atlassian/aws-elasticbeanstalk-deploy:0.2.3
             variables:
               AWS_ACCESS_KEY_ID:     $AWS_ACCESS_KEY_ID
@@ -29,7 +29,7 @@ pipelines:
             APPLICATION_NAME:        'alkemi.network'
             COMMAND:                 'deploy-only'
             VERSION_LABEL:           'alkemi-web-$BITBUCKET_BUILD_NUMBER'
-            ENVIRONMENT_NAME:        'staging'
+            ENVIRONMENT_NAME:        'alkemi-network-web-staging'
             WAIT:                    'true'
     - step:
         name:                        "Deploy to Production"
@@ -45,5 +45,5 @@ pipelines:
               APPLICATION_NAME:      'alkemi.network'
               COMMAND:               'deploy-only'
               VERSION_LABEL:         'alkemi-web-$BITBUCKET_BUILD_NUMBER'
-              ENVIRONMENT_NAME:      'production'
+              ENVIRONMENT_NAME:      'alkemi-network-web-production'
               WAIT:                  'true'
