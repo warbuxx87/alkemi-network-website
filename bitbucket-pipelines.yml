@@ -29,7 +29,7 @@ pipelines:
             APPLICATION_NAME:        'alkemi.network'
             COMMAND:                 'deploy-only'
             VERSION_LABEL:           'alkemi-web-$BITBUCKET_BUILD_NUMBER'
-            ENVIRONMENT_NAME:        'staging'
+            ENVIRONMENT_NAME:        'alkemi-network-web-staging'
             WAIT:                    'true'
     - step:
         name:                        "Deploy to Production"
@@ -45,5 +45,5 @@ pipelines:
               APPLICATION_NAME:      'alkemi.network'
               COMMAND:               'deploy-only'
               VERSION_LABEL:         'alkemi-web-$BITBUCKET_BUILD_NUMBER'
-              ENVIRONMENT_NAME:      'production'
+              ENVIRONMENT_NAME:      'alkemi-network-web-production'
               WAIT:                  'true'
