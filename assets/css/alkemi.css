@@ -23659,7 +23659,7 @@ header.st_header_area .st_default_btn {
 
 .st_menu ul > li {
   display: inline-block;
-  margin: 0 22px;
+  margin: 0 16px;
   text-transform: capitalize;
   position: relative;
 }
