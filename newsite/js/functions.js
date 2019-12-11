@@ -30,6 +30,39 @@ $(function() {
     $body.append($("<div class='preloader preloader-6'><div><span class='spinner'><span></div></div>"));
   }
 
+  /*===============================================
+   Color fade
+  ===============================================*/
+
+  $(window).scroll(function() {
+
+    // selectors
+    var $window = $(window),
+        $body = $('body'),
+        $panel = $('.panel');
+
+    // Change 33% earlier than scroll position so colour is there when you arrive.
+    var scroll = $window.scrollTop() + ($window.height() / 3);
+
+    $panel.each(function () {
+      var $this = $(this);
+
+      // if position is within range of this panel.
+      // So position of (position of top of div <= scroll position) && (position of bottom of div > scroll position).
+      // Remember we set the scroll to 33% earlier in scroll var.
+      if ($this.position().top <= scroll && $this.position().top + $this.height() > scroll) {
+
+        // Remove all classes on body with color-
+        $body.removeClass(function (index, css) {
+          return (css.match (/(^|\s)color-\S+/g) || []).join(' ');
+        });
+
+        // Add class of currently active div
+        $body.addClass('color-' + $(this).data('color'));
+      }
+    });
+
+  }).scroll();
 
   /*===============================================
     Navbar Menu
@@ -361,7 +394,7 @@ $(function() {
     htmlBody.animate({scrollTop : 0}, 600, "easeInOutQuart");
     return false;
   });
-  
+
 
   /*===============================================
     Portfolio
@@ -393,11 +426,11 @@ $(function() {
     var $defaults = {
       rewind: true,
       navText: ["<i class='ti-angle-left'></i>","<i class='ti-angle-right'></i>"],
-      autoHeight: true, 
-      autoplayTimeout: 4000, 
-      autoplaySpeed: 400, 
-      autoplayHoverPause: true, 
-      navSpeed: 350, 
+      autoHeight: true,
+      autoplayTimeout: 4000,
+      autoplaySpeed: 400,
+      autoplayHoverPause: true,
+      navSpeed: 350,
       dotsSpeed: 350
     }
 
@@ -464,7 +497,7 @@ $(function() {
       itemSelector: '.masonry-item'
     });
   });
-  
+
 
   /*===============================================
     Magnific Popup
@@ -477,7 +510,7 @@ $(function() {
       type: 'image',
       fixedContentPos: false,
       removalDelay: 200,
-      closeOnContentClick: true, 
+      closeOnContentClick: true,
       image: {
         titleSrc: 'data-image-title'
       }
@@ -625,13 +658,13 @@ $(function() {
     if ($this.parents(".accordion").find("li").hasClass("active")) {
       var accordionActiveContent = $this.parents(".accordion").find("li.active").children(".accordion-content");
       var accordionHeight = accordionActiveContent.prop("scrollHeight");
-      
+
       accordionActiveContent.css({'max-height': accordionHeight + "px"});
     }
 
   });
 
-  
+
   /*===============================================
     Counter
   ===============================================*/
@@ -648,7 +681,7 @@ $(function() {
           }
       });
     });
-    
+
   },{accX: 0, accY: -10});
 
 
@@ -702,7 +735,7 @@ $(function() {
 
   createAccountToggle.on("click", function() {
     var c = $(".create-account-box");
-    
+
     if (createAccountToggle.is(":checked")) {
       c.addClass("create-account-box-show");
     }
@@ -737,7 +770,7 @@ $(function() {
         }
       });
     });
-    
+
   },{accX: 0, accY: -10});
 
 
