@@ -272,15 +272,15 @@ input[type="time"],
 input[type="date"],
 input[type="search"],
 textarea {
-  background-color: #F5F9FD;
+  background-color: #F5F9FD !important;
   width: 100%;
   height:60px;
   border: none;
-  border: 1px solid rgba(30, 67, 221, 0.09);
-  padding: 14px 25px;
+  border: 1px solid rgba(30, 67, 221, 0.09) !important;
+  padding: 14px 25px !important;
   font-size: 1rem;
-  border-radius: 3px;
-  box-shadow: 0 3px 30px rgba(0, 0, 0, 0.02);
+  border-radius: 3px !important;
+  box-shadow: 0 3px 30px rgba(0, 0, 0, 0.02) !important;
   -webkit-transition: all 0.4s ease 0s;
   -ms-transition: all 0.4s ease 0s;
   -moz-transition: all 0.4s ease 0s;
@@ -289,7 +289,7 @@ textarea {
 }
 
 input[type="submit"] {
-  background-color: #00E3F6;
+  background-color: #00E3F6 !important;
   color: #FFFFFF;
   font-weight: 600;
   border: none;
@@ -35040,6 +35040,7 @@ h1, .h1 {
     letter-spacing: 1px;
     font-size: 0.995rem;
     margin-top: 20px !important;
+    border: 0px; !important;
 }
 
 .mc-field-group {
