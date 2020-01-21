@@ -271,20 +271,40 @@ input[type="tel"],
 input[type="time"],
 input[type="date"],
 input[type="search"],
-textarea {
+input{
   background-color: #F5F9FD !important;
   width: 100%;
   height:60px;
-  border: none;
+  border: 1px solid rgba(30, 67, 221, 0.09);
   padding: 14px 25px !important;
   font-size: 1rem;
   border-radius: 3px !important;
+  margin-bottom: 12px;
   box-shadow: 0 3px 30px rgba(0, 0, 0, 0.02) !important;
   -webkit-transition: all 0.4s ease 0s;
   -ms-transition: all 0.4s ease 0s;
   -moz-transition: all 0.4s ease 0s;
   -o-transition: all 0.4s ease 0s;
   transition: all 0.4s ease 0s;
+
+}
+
+textarea {
+  background-color: #F5F9FD !important;
+  width: 100%;
+  height:160px;
+  border: 1px solid rgba(30, 67, 221, 0.09);
+  padding: 14px 25px !important;
+  font-size: 1rem;
+  border-radius: 3px !important;
+  margin-bottom: 12px;
+  box-shadow: 0 3px 30px rgba(0, 0, 0, 0.02) !important;
+  -webkit-transition: all 0.4s ease 0s;
+  -ms-transition: all 0.4s ease 0s;
+  -moz-transition: all 0.4s ease 0s;
+  -o-transition: all 0.4s ease 0s;
+  transition: all 0.4s ease 0s;
+
 }
 
 input[type="submit"] {
@@ -34937,46 +34957,6 @@ h1, .h1 {
     max-width: 1200px !important;
 }
 
-.hs-form-required {
-    display: none;
-}
-
-
-.hs-form select {
-    background-color: #F5F9FD;
-    width: 100%;
-    height: 60px;
-    border: none;
-    border: 1px solid rgba(30, 67, 221, 0.09);
-        padding: 14px 25px;
-    font-size: 1rem;
-    border-radius: 3px;
-    box-shadow: 0 3px 30px rgba(0, 0, 0, 0.02);
-    -webkit-transition: all 0.4s ease 0s;
-    -ms-transition: all 0.4s ease 0s;
-    -moz-transition: all 0.4s ease 0s;
-    -o-transition: all 0.4s ease 0s;
-    transition: all 0.4s ease 0s;
-}
-
-.hs-form-required {
-    display: none;
-}
-
-.hs-button.primary.large {
-    color: #ffffff;
-    background-color: #4785a5;
-    border-radius: 90px;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    font-size: 0.995rem;
-}
-
-.hs-form textarea {
-    height: 150px;
-    width: 100% !important;
-}
-
 .form-columns-1 {
     max-width: 1200px !important;
 }
@@ -34993,11 +34973,6 @@ h1, .h1 {
     display: none;
 }
 
-.hs_submit.hs-submit {
-    text-align: center;
-    margin-top: 20px;
-}
-
 .submitted-message {
     text-align: center;
 }
@@ -35009,15 +34984,7 @@ h1, .h1 {
     color: #4785a5;
 }
 
-@media only screen and (max-width: 575.98px) {
-.hs_phone {
-    display: none;
-}
 
-.hs_company {
-    display: none;
-}
-}
 
 .st_section_heding_title_40 {
   text-align: center;
@@ -35031,21 +34998,43 @@ h1, .h1 {
   text-align: center;
 }
 
-.sub-button {
-    color: #ffffff;
-    background-color: #4785a5 !important;
-    border-radius: 90px !important;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    font-size: 0.995rem;
-    margin-top: 20px !important;
-    border: 0px; !important;
-}
-
-.mc-field-group {
-    padding-bottom: 10px;
-}
-
 #mc-embedded-subscribe {
   margin: 0 auto !important;
 }
+
+.contact-button {
+  margin-top: 20px !important;
+  margin-bottom: 20px !important;
+}
+
+.submit-result span {
+  display: none;
+  -webkit-transition: ease-out 0.2s;
+  transition: ease-out 0.2s;
+}
+
+.submit-result span.show-result {
+  margin-top: 30px;
+  display: block;
+}
+
+
+#success, #error {
+    position: relative;
+    top: 10px;
+    display: block;
+    right: 0;
+    left: 0;
+    bottom: -15px;
+    display: none;
+    font-weight: 600;
+
+}
+
+#success {
+  color: #24963e;
+}
+#error {
+  color: #c62f3e;
+}
+
