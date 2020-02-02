@@ -1,0 +1,28 @@
+{
+  "name": "alkemi.network",
+  "version": "1.0.0",
+  "description": "Alkemi's public website on alkemi.network",
+  "main": "index.js",
+  "dependencies": {
+    "lambda-mailer": "^0.2.0"
+  },
+  "devDependencies": {},
+  "scripts": {
+    "test": "npm test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@bitbucket.org/project-alkemi/alkemi-network-website.git"
+  },
+  "keywords": [
+    "alkemi",
+    "prime",
+    "broker",
+    "DeFi",
+    "Ethereum",
+    "Liquiidty"
+  ],
+  "author": "Ben Cooper <ben@alkemi.ai>",
+  "license": "MIT",
+  "homepage": "https://bitbucket.org/project-alkemi/alkemi-network-website"
+}
