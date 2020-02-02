@@ -14,8 +14,8 @@
 
 ## Latest Deployment URLS
 
-- [Production](https://switchboard-api.alkemi.tech/)
-- [Staging](https://switchboard.alkemi.tech)
+- [Production](https://alkemi.network/)
+- [Staging](https://staging.alkemi.network)
 - [Service Status](https://status.alkemi.tech/service/website)
 
 ## Usage
