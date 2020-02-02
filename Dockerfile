@@ -1,3 +1,3 @@
 FROM trafex/alpine-nginx-php7
 COPY . /usr/share/nginx/html
-EXPOSE 80 443
+EXPOSE 8080 443
