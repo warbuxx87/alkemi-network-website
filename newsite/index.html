@@ -129,32 +129,69 @@
             </div>
           </div>
           <div class="row">
-            <div class="col-12 col-lg-5 mb-8 mb-lg-0">
-              <div class="row">
+             <div class="col-12 col-lg-5 mb-8 mb-lg-0">
+               <div class="row">
 
-                <div class="col-12 col-md-4 col-lg-6 mb-8 mb-md-0 mb-lg-5 animated" data-animation="fadeInUp" data-animation-delay="150">
-                  <div class="icon-5x mb-4">
-                    <i class="ti-email"></i>
-                  </div>
-                  <p class="mb-0"><a href="mailto:hello@alkemi.network" class="text-white">hell0@alkemi.network</a>
-                </div>
+                 <div class="col-12 col-md-4 col-lg-6 animated" data-animation="fadeInUp" data-animation-delay="150">
+                   <div class="icon-5x mb-4">
+                     <i class="ti-email"></i>
+                   </div>
+                   <p class="mb-0"><a href="mailto:hello@alkemi.ai<" class="text-white">hello@alkemi.ai</a></p>
+                 </div>
 
-                <div class="col-12 col-md-4 col-lg-6 mb-8 mb-md-0 mb-lg-5 animated" data-animation="fadeInUp" data-animation-delay="150">
-                  <div class="icon-5x mb-4">
-                    <i class="ti-location-pin"></i>
-                  </div>
-                  <p class="mb-0">New York, Toronto</p>
-                </div>
-            </div>
-            <div class="col-12 col-lg-6 offset-lg-1 animated" data-animation="fadeInUp" data-animation-delay="150">
-              <script charset="utf-8" type="text/javascript" src="//js.hsforms.net/forms/shell.js"></script>
-              <script>
-              hbspt.forms.create({
-	               portalId: "1948713",
-	                formId: "1eb3d79e-7eb8-4758-b93c-dd3634f77a3f"
-                });
-              </script>
-            </div>
+                 <div class="col-12 col-md-4 col-lg-6 mb-8 mb-md-0 mb-lg-5 animated" data-animation="fadeInUp" data-animation-delay="150">
+                   <div class="icon-5x mb-4">
+                     <i class="ti-location-pin"></i>
+                   </div>
+                   <p class="mb-0">New York, Toronto</p>
+                 </div>
+
+               </div>
+             </div>
+             <div class="col-12 col-lg-6 offset-lg-1 animated" data-animation="fadeInUp" data-animation-delay="150">
+               <div class="contact-form">
+                 <form class="mb-0" id="cf" name="cf" action="include/sendemail.php" method="post" autocomplete="off">
+                   <div class="form-row">
+
+                     <div class="col-12 col-md-6">
+                       <div class="form-group">
+                         <input type="text" id="cf-name" name="cf-name" placeholder="Enter your name" class="form-control required">
+                       </div>
+                     </div>
+
+                     <div class="col-12 col-md-6">
+                       <div class="form-group">
+                         <input type="email" id="cf-email" name="cf-email" placeholder="Enter your email address" class="form-control required">
+                       </div>
+                     </div>
+
+                     <div class="col-12">
+                       <div class="form-group">
+                         <input type="text" id="cf-subject" name="cf-subject" placeholder="Subject (Optional)" class="form-control">
+                       </div>
+                     </div>
+
+                     <div class="col-12 mb-4">
+                       <div class="form-group">
+                         <textarea name="cf-message" id="cf-message" placeholder="Here goes your message" class="form-control required" rows="7"></textarea>
+                       </div>
+                     </div>
+
+                     <div class="col-12 d-none">
+                       <input type="text" id="cf-botcheck" name="cf-botcheck" value="">
+                     </div>
+
+                     <input type="hidden" name="prefix" value="cf-">
+
+                     <div class="col-12">
+                       <button class="btn btn-soft-white" type="submit" id="cf-submit" name="cf-submit">Send Message</button>
+                     </div>
+
+                   </div>
+                 </form>
+                 <div class="contact-form-result"></div>
+               </div>
+             </div>
           </div>
         </div>
       </section>
