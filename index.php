@@ -65,6 +65,8 @@
             <a class="nav-link" href="#contact">Contact</a>
           </li>
         </ul>
+        <!-- Button -->
+        <a class="btn btn-soft-white d-block d-lg-none d-xl-inline-block mb-3 mb-lg-0 ml-lg-3 w-100 w-lg-auto" href="https://alkemi.network/press/"  data-on-navbar-light="btn-soft-secondary" data-on-navbar-dark="btn-soft-white">Press</a>
       </div>
     </nav>
 
@@ -149,7 +151,7 @@
                </div>
              </div>
              <div class="col-12 col-lg-6 offset-lg-1 animated" data-animation="fadeInUp" data-animation-delay="150">
-  
+
              </div>
           </div>
         </div>
@@ -164,22 +166,22 @@
           <div class="col-lg-10 col-xl-12 col-xxl-10 mx-auto text-center">
             <ul class="list-inline mb-5">
               <li class="list-inline-item mx-0">
-                <a class="btn btn-icon btn-text-secondary text-gray-400" href="https://t.me/project_alkemi" tabindex="0">
+                <a class="btn btn-icon btn-text-secondary text-gray-400" href="https://t.me/project_alkemi" target="_blank" tabindex="0">
                   <i class="fab fa-telegram-plane btn-icon-inner"></i>
                 </a>
               </li>
               <li class="list-inline-item mx-0">
-                <a class="btn btn-icon btn-text-secondary text-gray-400" href="https://twitter.com/AlkemiOfficial?lang=en" tabindex="0">
+                <a class="btn btn-icon btn-text-secondary text-gray-400" href="https://twitter.com/AlkemiOfficial?lang=en" target="_blank" tabindex="0">
                   <i class="fab fa-twitter btn-icon-inner"></i>
                 </a>
               </li>
               <li class="list-inline-item mx-0">
-                <a class="btn btn-icon btn-text-secondary text-gray-400" href="https://www.linkedin.com/company/project-alkemi/" tabindex="0">
+                <a class="btn btn-icon btn-text-secondary text-gray-400" href="https://www.linkedin.com/company/project-alkemi" target="_blank" tabindex="0">
                   <i class="fab fa-linkedin-in btn-icon-inner"></i>
                 </a>
               </li>
               <li class="list-inline-item mx-0">
-                <a class="btn btn-icon btn-text-secondary text-gray-400" href="https://github.com/project-alkemi" tabindex="0">
+                <a class="btn btn-icon btn-text-secondary text-gray-400" href="https://github.com/project-alkemi" target="_blank" tabindex="0">
                   <i class="fab fa-github btn-icon-inner"></i>
                 </a>
               </li>
@@ -193,10 +195,10 @@
     <!-- Fullpage - Social icons -->
     <nav class="ln-social-icons">
       <ul class="mx-auto">
-        <li><a href="https://t.me/project_alkemi"><i class="fab fa-telegram-plane"></i></a></li>
-        <li><a href="https://twitter.com/AlkemiOfficial?lang=en"><i class="fab fa-twitter"></i></a></li>
-        <li><a href="https://github.com/project-alkemi"><i class="fab fa-github"></i></a></li>
-        <li><a href="https://www.linkedin.com/company/project-alkemi/"><i class="fab fa-linkedin-in"></i></a></li>
+        <li><a href="https://twitter.com/AlkemiOfficial?lang=en" target="_blank"><i class="fab fa-twitter"></i></a></li>
+        <li><a href="https://github.com/project-alkemi" target="_blank"><i class="fab fa-github"></i></a></li>
+        <li><a href="https://www.linkedin.com/company/project-alkemi" target="_blank"><i class="fab fa-linkedin-in"></i></a></li>
+        <li><a href="https://angel.co/company/alkemi" target="_blank"><i class="fab fa-angellist"></i></a></li>
       </ul>
     </nav>
 
