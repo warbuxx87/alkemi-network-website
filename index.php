@@ -152,30 +152,45 @@
              </div>
              <div class="col-12 col-lg-6 offset-lg-1 animated" data-animation="fadeInUp" data-animation-delay="150">
                <div class="contact-form">
-                 <form action="https://formspree.io/mbjzbwaj" method="POST" id="my-form">
+                 <form class="mb-0" id="cf" name="cf" action="https://formspree.io/f/mlebbodp" method="post" autocomplete="off" id="my-form">
+                   <div class="form-row">
 
-   <div class="form-group">
-     <label for="firstName"> First Name</label>
-     <input type="text" id="firstName" name="firstName">
-   </div>
+                     <div class="col-12 col-md-6">
+                       <div class="form-group">
+                         <input type="text" id="cf-name" name="cf-name" placeholder="Enter your name" class="form-control required">
+                       </div>
+                     </div>
 
-   <div class="form-group">
-     <label for="latsName">Last Name</label>
-     <input type="text" id="lastName" name="lastName">
-   </div>
+                     <div class="col-12 col-md-6">
+                       <div class="form-group">
+                         <input type="email" id="cf-email" name="cf-email" placeholder="Enter your email address" class="form-control required">
+                       </div>
+                     </div>
 
-   <div class="form-group">
-     <label for="email">Email</label>
-     <input type="email" id="email" name="email">
-   </div>
+                     <div class="col-12">
+                       <div class="form-group">
+                         <input type="text" id="cf-subject" name="cf-subject" placeholder="Subject (Optional)" class="form-control">
+                       </div>
+                     </div>
 
-   <div class="form-group">
-     <label for="massage">Massage</label>
-     <textarea name="massage" id="massage" cols="30" rows="10"></textarea>
-   </div>
+                     <div class="col-12 mb-4">
+                       <div class="form-group">
+                         <textarea name="cf-message" id="cf-message" placeholder="Your Message Here" class="form-control required" rows="7"></textarea>
+                       </div>
+                     </div>
 
-   <button type="submit">Submit</button>
- </form>
+                     <div class="col-12 d-none">
+                       <input type="text" id="cf-botcheck" name="cf-botcheck" value="">
+                     </div>
+
+                     <input type="hidden" name="prefix" value="cf-">
+
+                     <div class="col-12">
+                       <button class="btn btn-soft-white" type="submit">Send Message</button>
+                     </div>
+
+                   </div>
+                 </form>
                   <div id="status"></div>
                </div>
              </div>
