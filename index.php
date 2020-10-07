@@ -152,7 +152,7 @@
              </div>
              <div class="col-12 col-lg-6 offset-lg-1 animated" data-animation="fadeInUp" data-animation-delay="150">
                <div class="contact-form">
-                 <form class="mb-0" id="cf" name="cf" action="https://formspree.io/f/mlebbodp" method="post" autocomplete="off">
+                 <form class="mb-0" id="cf" name="cf" action="https://formspree.io/f/mlebbodp" method="post" autocomplete="off" id="contact-form">
                    <div class="form-row">
 
                      <div class="col-12 col-md-6">
@@ -186,12 +186,12 @@
                      <input type="hidden" name="prefix" value="cf-">
 
                      <div class="col-12">
-                       <button class="btn btn-soft-white" type="submit" id="cf-submit" name="cf-submit">Send Message</button>
+                       <button class="btn btn-soft-white" type="submit">Send Message</button>
                      </div>
 
                    </div>
                  </form>
-                 <div class="contact-form-result"></div>
+                  <div id="status"></div>
                </div>
              </div>
           </div>
