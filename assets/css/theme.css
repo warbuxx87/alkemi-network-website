@@ -20361,16 +20361,16 @@ button.mfp-arrow.mfp-arrow-right::after {
   text-align: center;
   padding: 10px;
   margin: 0 auto;
+  margin-top: 40px !important;
   border-radius: 8px;
 }
 #status.success {
-  background-color: rgb(211, 250, 153);
-  animation: status 4s ease forwards;
+  color: #0ef780;
+  animation: status 6s ease forwards;
 }
 #status.error {
-  background-color: rgb(250, 129, 92);
-  color: white;
-  animation: status 4s ease forwards;
+  color: #D72638;
+  animation: status 6s ease forwards;
 }
 @keyframes status {
   0% {
