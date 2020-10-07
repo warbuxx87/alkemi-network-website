@@ -20358,10 +20358,10 @@ button.mfp-arrow.mfp-arrow-right::after {
 #status {
   width: 90%;
   max-width: 500px;
-  text-align: center;
+  text-align: left;
   padding: 10px;
   margin: 0 auto;
-  margin-top: 40px !important;
+  margin-top: 20px !important;
   border-radius: 8px;
 }
 #status.success {
