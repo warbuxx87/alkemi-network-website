@@ -66,7 +66,7 @@
           </li>
         </ul>
         <!-- Button -->
-        <a class="btn btn-soft-white d-block d-lg-none d-xl-inline-block mb-3 mb-lg-0 ml-lg-3 w-100 w-lg-auto" href="https://alkemi.network/press/"  data-on-navbar-light="btn-soft-secondary" data-on-navbar-dark="btn-soft-white">Press</a>
+        <a class="btn btn-soft-white d-block d-lg-none d-xl-inline-block mb-3 mb-lg-0 ml-lg-3 w-100 w-lg-auto" href="https://alkemi.network/press/"  data-on-navbar-light="btn-soft-secondary" data-on-navbar-dark="btn-soft-white">Press Kit</a>
       </div>
     </nav>
 
