@@ -1,13 +1,32 @@
 body {
 	padding: 15px 0;
-	font-family: "Trebuchet MS", Arial, Helvetica, sans-serif;
+	font-family: "Open sans", Arial, Helvetica, sans-serif;
 	font-size: 0.9em;
 	line-height:1.6em;
+}
+
+h2 {
+  font-family: "Open sans", Arial, Helvetica, sans-serif !important;
+	font-weight: 600 !important;
+	color: #000 !important;
 }
 
 img {
 	width: 100%;
 }
+.logo {
+	max-width: 130px;
+}
+.menulogo {
+	padding: 0px 0px 10px 10px;
+}
+a:link {
+	color: #100bd6 !important;
+}
+a:visited {
+  color: #100bd6 !important;
+}
+
 
 #navigation h1.nav-header {
 	padding: 0 15px;
@@ -44,7 +63,7 @@ img {
 }
 
 #content li.done {
-	color: #008000;
+	color: #100bd6;
 	text-decoration: line-through;
 }
 
@@ -58,7 +77,7 @@ img {
 
 #content .iframe-container {
 	position: relative;
-	/* Magic! Makes sure the container is high enough to show the entire iframe 
+	/* Magic! Makes sure the container is high enough to show the entire iframe
 	 * Thanks to http://andmag.se/2011/11/responsive-embeds/ */
 	padding-bottom: 56.5%;
 }
@@ -69,6 +88,32 @@ img {
 	left: 0;
 	width: 100%;
 	height: 100%;
+}
+
+.btn {
+	  background-color: #f0f0ff;
+    border: none;
+    color: #1818e6;
+    padding: 8px 20px;
+    font-weight: 600;
+    margin-left: 10px;
+    width: 135px;
+    border-radius: 4px;
+}
+
+.btn:hover {
+	  background-color: #e4e4ff;
+    border: none;
+    color: #1818e6;
+    padding: 8px 20px;
+    font-weight: 600;
+    margin-left: 10px;
+    width: 135px;
+    border-radius: 4px;
+}
+
+#navigation a {
+	color: #000 !important;
 }
 
 @media (max-width: 767px) {

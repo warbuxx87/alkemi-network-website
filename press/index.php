@@ -7,15 +7,17 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>Alkemi</title>
 	<link href="uikit.gradient.min.css" rel="stylesheet" type="text/css">
-	<link href="style.css" rel="stylesheet" type="text/css">
+	 <link href='http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,700,300,500,600,800,400' rel='stylesheet' type='text/css'>
+	 <link href="style.css" rel="stylesheet" type="text/css">
 </head>
 
 <body data-gr-c-s-loaded="true" style="">
 	<div class="uk-container uk-container-center">
 		<div class="uk-grid">
 			<div id="navigation" class="uk-width-medium-1-4">
-				<h1 class="nav-header">Alkemi</h1>
-				<a class="nav-header" href="https://alkemi.network">alkemi.network</a>
+				<div class="menulogo">
+				<img class="logo" src="./logos/logovert.svg" alt="Alkemi">
+			  </div>
 				<ul class="uk-nav uk-nav-side">
 					<li><a href="#factsheet">Factsheet</a></li>
 					<li><a href="#overview">Overview</a></li>
@@ -28,6 +30,7 @@
 					<li><a href="#credits">Team</a></li>
 					<li><a href="#contact">Contact</a></li>
 				</ul>
+				<a href="https://alkemi.network/"><button class="btn" type="button">Main Site</button></a>
 			</div>
 			<div id="content" class="uk-width-medium-3-4">
 				<div class="uk-grid">
@@ -51,7 +54,7 @@
 							<a href="mailto:founders@alkemi.ai">founders@alkemi.ai</a>
 						</p>
 						<p>
-							<strong>Social:</strong><br><a href="http://twitter.com/AlkemiOfficial">Twitter</a><br><a href="https://t.me/project_alkemi">Telegram</a><br><a target="_blank" href="https://www.facebook.com/AlkemiOfficial/">Facebook</a><br> </p>
+							<strong>Social:</strong><br><a target="_blank" href="http://twitter.com/AlkemiOfficial">Twitter</a><br><a target="_blank" href="https://angel.co/company/alkemi">Angellist</a><br><a target="_blank" href="https://www.facebook.com/AlkemiOfficial/">Facebook</a><br> </p>
 						<p>
 							<!--<strong>Releases:</strong><br />-->
 						</p>
@@ -115,9 +118,9 @@
 				</a>
 
 				<div class="uk-grid images" style="position: relative; height: 198.797px;">
-					<div class="uk-width-medium-1-2" style="position: absolute; left: 0px; top: 0px;"><a href="logo.png"><img src="logo.png" alt="logo"></a></div>
-					<div class="uk-width-medium-1-2" style="position: absolute; left: 436px; top: 0px;"><a href="icon.png"><img src="icon.png" alt="logo"></a></div>
-					<div class="uk-width-medium-1-2" style="position: absolute; left: 436px; top: 0px;"><a href="icon2.png"><img src="icon2.png" alt="logo"></a></div>
+					<div class="uk-width-medium-1-2" style="width: 430px; position: absolute; left: 0px; top: 0px;"><a href="logos/logo.png"><img src="logos/logo.svg" alt="logo"></a></div>
+					<div class="uk-width-medium-1-2" style="width: 190px; position: absolute; left: 436px; top: 0px;"><a href="logos/logovert.svg"><img src="logos/logovert.svg" alt="logo"></a></div>
+					<div class="uk-width-medium-1-2" style="width: 430px; position: absolute; left: 436px; top: 0px;"><a href="logos/logodisc.svg"><img src="logos/logodisc.svg" alt="logo"></a></div>
 				</div>
 				<hr>
 				<h2 id="awards">Awards &amp; Recognition</h2>
@@ -158,20 +161,21 @@
 					<div class="uk-width-medium-1-2">
 						<h2 id="credits">Team</h2>
 						<p><strong>Ryan Breen</strong><br>Founder &amp; CEO</p>
-						<p><strong>Ben Cooper</strong><br>Director, UI/UX & Brand</p>
-						<p><strong>Alim Khamisa</strong><br>Director, Strategy & Operations</p>
-						<p><strong>Brian Mahoney</strong><br>VP, Strategy & Business Development</p>
-						<p><strong>Haythem Sellami</strong><br>Smart Contract Engineer</p>
-
+						<p><strong>Ben Cooper</strong><br>Co-founder, Director UI/UX & Brand</p>
+            <p><strong>Brian Mahoney</strong><br>Co-Founder, CSO</p>
+						<p><strong>Engin Erdogan</strong><br>Head of Product</p>
+						<p><strong>Zakarya Laaliou</strong><br>Senior Developer</p>
+						<p><strong>Jonathan Ip</strong><br>General Counsel</p>
+						<p><strong>Raghu Raaman Thiyagharajan </strong><br>Senior Smart Contract Developer</p>
 
 					</div>
 					<div class="uk-width-medium-1-2">
 						<h2 id="contact">Contact</h2>
-						<p><strong>Inquiries</strong><br><a href="mailto:hello@alkemi.ai">hello@alkemi.ai</a></p>
-						<p><strong>Twitter</strong><br><a href="http://twitter.com/alkemiofficial">http://twitter.com/AlkemiOfficial</a></p>
-						<p><strong>Facebook</strong><br><a href="https://facebook.com/AlkemiOfficial">https://facebook.com/AlkemiOfficial</a></p>
-						<p><strong>Medium</strong><br><a href="https://medium.com/alkemi">https://medium.com/alkemi</a></p>
-						<p><strong>Web</strong><br><a href="https://alkemi.network/">alkemi.network</a></p>
+						<p><strong>Inquiries</strong><br><a target="_blank" href="mailto:hello@alkemi.ai">hello@alkemi.ai</a></p>
+						<p><strong>Twitter</strong><br><a target="_blank" href="http://twitter.com/alkemiofficial">http://twitter.com/AlkemiOfficial</a></p>
+						<p><strong>Facebook</strong><br><a target="_blank" href="https://facebook.com/AlkemiOfficial">https://facebook.com/AlkemiOfficial</a></p>
+						<p><strong>Medium</strong><br><a target="_blank" href="https://medium.com/alkemi">https://medium.com/alkemi</a></p>
+						<p><strong>Web</strong><br><a target="_blank" href="https://alkemi.network/">alkemi.network</a></p>
 					</div>
 				</div>
 
