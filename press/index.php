@@ -113,7 +113,7 @@
 					<div class="uk-width-medium-1-2" style="position: absolute; left: 436px; top: 560px;"><a href="alkemi-team3.jpg"><img src="alkemi-team3.jpg" alt="alkemi-team.jpg"></a></div>
 					<div class="uk-width-medium-1-2" style="position: absolute; left: 436px; top: 560px;"><a href="alkemi-mock.jpg"><img src="alkemi-mock.jpg" alt="alkemi-mock.jpg"></a></div>
 				</div>
-				<p class="images-text">There are far more images available for Alkemi, but these are the ones we felt would be most useful to you. If you have specific requests, please do <a href="#contact">contact us</a>!</p>
+				<p class="images-text">There are far more images available for Alkemi, but these are the ones we felt would be most useful to you. If you have specific requests, please do contact us to request more!</p>
 
 				<hr>
 
