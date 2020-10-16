@@ -3,7 +3,23 @@
 
 <head>
 	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-
+	<link rel="apple-touch-icon" sizes="57x57" href="../assets/images/favicon/apple-icon-57x57.png">
+	<link rel="apple-touch-icon" sizes="60x60" href="../assets/images/favicon/apple-icon-60x60.png">
+	<link rel="apple-touch-icon" sizes="72x72" href="../assets/images/favicon/apple-icon-72x72.png">
+	<link rel="apple-touch-icon" sizes="76x76" href="../assets/images/favicon/apple-icon-76x76.png">
+	<link rel="apple-touch-icon" sizes="114x114" href="../assets/images/favicon/apple-icon-114x114.png">
+	<link rel="apple-touch-icon" sizes="120x120" href="../assets/images/favicon/apple-icon-120x120.png">
+	<link rel="apple-touch-icon" sizes="144x144" href="../assets/images/favicon/apple-icon-144x144.png">
+	<link rel="apple-touch-icon" sizes="152x152" href="../assets/images/favicon/apple-icon-152x152.png">
+	<link rel="apple-touch-icon" sizes="180x180" href="../assets/images/favicon/apple-icon-180x180.png">
+	<link rel="icon" type="image/png" sizes="192x192"  href="../assets/images/favicon/android-icon-192x192.png">
+	<link rel="icon" type="image/png" sizes="32x32" href="../assets/images/favicon/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="96x96" href="../assets/images/favicon/favicon-96x96.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="../assets/images/favicon/favicon-16x16.png">
+	<link rel="manifest" href="./favicon/manifest.json">
+	<meta name="msapplication-TileColor" content="#ffffff">
+	<meta name="msapplication-TileImage" content="../assets/images/favicon/ms-icon-144x144.png">
+	<meta name="theme-color" content="#ffffff">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>Alkemi</title>
 	<link href="uikit.gradient.min.css" rel="stylesheet" type="text/css">
@@ -63,17 +79,10 @@
 					<div class="uk-width-medium-4-6">
 						<h2 id="overview">Overview</h2>
 						<p>
-							Alkemi is an open prime platform, addressing a $4 billion immediate market opportunity to bridge the gap between traditional capital markets institutions and fragmented liquidity markets
+							Alkemi is a business-to-contract network that bridges Decentralized Finance ('DeFi') to Centralized Institutions ('CeFi'). We are fostering the next stage of growth for decentralized finance by connecting these bifurcated markets. We unlock centralized liquidity through trust, composability, and transparency.</p>
+
+	           <p>Our pooled liquidity platform facilitates secure capital flow and tooling for rapid and agile adaptation to DeFi. With our network's flagship product, Alkemi Earn, we optimize DeFi access for our partners within their existing platforms while seamlessly adapting operational workflows involving risk management, compliance, and strategy.
 						</p>
-						<ul>
-							<li>The Alkemi Network is an open finance prime brokerage platform with 3 core applications powered by decentralized liquidity pools.
-							</li>
-							<li>Open, transparent finance is the future. By embracing decentralized technologies, Alkemi is rewiring capital markets to make it fundamentally more inclusive and inherently scalable in this increasingly digital world.
-							</li>
-							<li>The only way to drive real mainstream adoption, to realize the massive potential of a globally accessible financial system is through institutional adoption on ramps. Bridging the gap, so to speak — Driving efficiency in digital asset markets and, thereby, facilitating the next wave of wealth creation powered programmable assets.
-							</li>
-							<li>We are a distributed team of 8 people on 3 continents, 6 countries, and 7 cities with expertise across technology, security, crypto, design, and capital markets.
-						</ul>
 					</div>
 				</div>
 
@@ -102,8 +111,7 @@
 					<div class="uk-width-medium-1-2" style="position: absolute; left: 436px; top: 560px;"><a href="alkemi-team.jpg"><img src="alkemi-team.jpg" alt="alkemi-team.jpg"></a></div>
 					<div class="uk-width-medium-1-2" style="position: absolute; left: 436px; top: 560px;"><a href="alkemi-team2.jpg"><img src="alkemi-team2.jpg" alt="alkemi-team2.jpg"></a></div>
 					<div class="uk-width-medium-1-2" style="position: absolute; left: 436px; top: 560px;"><a href="alkemi-team3.jpg"><img src="alkemi-team3.jpg" alt="alkemi-team.jpg"></a></div>
-					<div class="uk-width-medium-1-2" style="position: absolute; left: 0px; top: 1472px;"><a href="alkemi-app-concept.jpg"><img src="alkemi-app-concept.jpg" alt="alkemi-app-concept.jpg"></a></div>
-					<div class="uk-width-medium-1-2" style="position: absolute; left: 436px; top: 1506px;"><a href="alkemi-dark_v2_login_traditional.jpg"><img src="alkemi-dark_v2_login_traditional.jpg" alt="alkemi-dark_v2_login_traditional.jpg"></a></div>
+					<div class="uk-width-medium-1-2" style="position: absolute; left: 436px; top: 560px;"><a href="alkemi-mock.jpg"><img src="alkemi-mock.jpg" alt="alkemi-mock.jpg"></a></div>
 				</div>
 				<p class="images-text">There are far more images available for Alkemi, but these are the ones we felt would be most useful to you. If you have specific requests, please do <a href="#contact">contact us</a>!</p>
 
