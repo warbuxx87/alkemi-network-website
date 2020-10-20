@@ -121,7 +121,7 @@
 				<a href="https://alkemi.network/press/alkemi-brand-kit.zip">
 					<div class="uk-alert">download logo files as .zip (1MB)</div>
 				</a>
-				<a href="https://alkemi.network/press/Alkemi_Brand_Guidelines.pdf">
+				<a href="https://alkemi.network/press/alkemi-brand-guidelines.pdf">
 					<div class="uk-alert">view brand guidelines pdf (1MB)</div>
 				</a>
 
