@@ -1,1 +1,21 @@
-﻿/* Place Your Custom Styles Here */
+﻿.blockquote-footer {
+  font-size: 13px !important;
+  color:#ffffff !important;
+}
+
+.border-light {
+  border-color: #ffffff91 !important;
+}
+
+.card-text {
+  color: #ffffffc7 !important;
+}
+
+.card:hover{
+    background-color: #fbfaff0a !important;
+}
+
+.card a {
+  color: #ffffff !important;
+  font-size: 13px !important;
+}
