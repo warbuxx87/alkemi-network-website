@@ -135,7 +135,7 @@
         <div class="container align-self-xl-center text-white">
           <div class="row">
             <div class="col-12 col-xl-8">
-              <h2 class="mb-4 animated" data-animation="fadeInUp">What we Do</h2>
+              <h2 class="mb-5 animated" data-animation="fadeInUp">API enabled liquidity pool</h2>
               <h6 class="mb-4 animated" data-animation="fadeInUp" data-animation-delay="150">Alkemi is a business-to-contract network that bridges Decentralized Finance ('DeFi') to Centralized Institutions ('CeFi'). We are fostering the next stage of growth for decentralized finance by connecting these bifurcated markets. We unlock centralized liquidity through trust, composability, and transparency.</h6>
               <h6 class="animated" data-animation="fadeInUp" data-animation-delay="150">Our pooled liquidity platform facilitates secure capital flow and tooling for rapid and agile adaptation to DeFi. With our network's flagship product, Alkemi Earn, we optimize DeFi access for our partners within their existing platforms while seamlessly adapting operational workflows involving risk management, compliance, and strategy.</h6>
             </div>
@@ -147,7 +147,7 @@
         <div class="container align-self-xl-center text-white">
           <div class="row">
           <div class="col-12">
-            <h2 class="mb-4 animated" data-animation="fadeInUp">Articles</h2>
+            <h2 class="mb-5 animated" data-animation="fadeInUp">Articles</h2>
         <div class="row d-flex ">
        <div class="col-12 col-md-4 mb-4 mt-2 animated" data-animation="fadeInUp" data-animation-delay="150">
            <div class="card shadow-none bg-transparent h-100 border-light  bg-light shadow">
@@ -258,7 +258,7 @@
         <div class="container align-self-center text-white">
           <div class="row mb-7">
             <div class="col-12 col-xl-6">
-              <h2 class="mb-4 animated" data-animation="fadeInUp">Contact Us</h2>
+              <h2 class="mb-5 animated" data-animation="fadeInUp">Contact Us</h2>
               <p class="animated" data-animation="fadeInUp" data-animation-delay="150">Want to know more about us? Give us a call or drop us an email and we will get back to you as soon as we can.</p>
             </div>
           </div>
