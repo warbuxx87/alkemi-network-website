@@ -15,7 +15,15 @@
     background-color: #fbfaff0a !important;
 }
 
+.lighttext{
+    color: #ffffffcc !important;
+}
+
 .card a {
   color: #ffffff !important;
   font-size: 13px !important;
+}
+
+.navbar-nav {
+  font-size: 1rem !important;
 }
