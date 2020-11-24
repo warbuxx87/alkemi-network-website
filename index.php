@@ -158,26 +158,26 @@
           <div class="col-12">
             <h2 class="mb-5 animated" data-animation="fadeInUp">Articles</h2>
         <div class="row d-flex ">
-       <div class="col-12 col-md-4 mb-4 mt-2 animated" data-animation="fadeInUp" data-animation-delay="150">
-           <div class="card shadow-none bg-transparent h-100 border-light  bg-light shadow">
-               <div class="card-body d-flex flex-column">
-                   <blockquote class="blockquote mb-4 pb-2">
-                       <p class="mb-0 font-weight-bold">Introduction to the Alkemi Network</p>
-                   </blockquote>
-                   <p class="card-text mb-3">Alkemi is an open prime platform, addressing a $4 billion immediate market opportunity to bridge the gap between traditional capital markets..</p>
-                   <div class="w-100 pb-1"></div>
-                   <div class="d-flex align-items-center mt-auto">
-                     <div class="m-2">
-                         <footer class="blockquote-footer">Medium</footer>
-                     </div>
-                       <div class="meta-item ml-auto">
-                           <a href="https://medium.com/alkemi/the-alkemi-network-7b78983ac0b0" class="stretched-link" target="_blank">
-                               <i class="fas fa-link m-1"></i>Read more</a>
-                       </div>
-                   </div>
-               </div>
-           </div>
-       </div>
+          <div class="col-12 col-md-4 mb-4 mt-2 animated" data-animation="fadeInUp" data-animation-delay="150">
+              <div class="card shadow-none bg-transparent h-100 border-light  bg-light shadow">
+                  <div class="card-body d-flex flex-column">
+                      <blockquote class="blockquote mb-4 pb-2">
+                          <p class="mb-0 font-weight-bold">The Next Frontier of Capital Allocation</p>
+                      </blockquote>
+                      <p class="card-text mb-3">Alkemi is an API-based liquidity network. We are on a mission to bridge DeFi and CeFi with our flagship product, Alkemi Earn... </p>
+                      <div class="w-100 pb-1"></div>
+                      <div class="d-flex align-items-center mt-auto">
+                        <div class="m-2">
+                            <footer class="blockquote-footer">Medium</footer>
+                        </div>
+                          <div class="meta-item ml-auto">
+                              <a href="https://medium.com/alkemi/the-next-frontier-of-capital-allocation-7fc16aea64e9" class="stretched-link" target="_blank">
+                                  <i class="fas fa-link m-1"></i>Read more</a>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+          </div>
        <div class="col-12 col-md-4 mb-4 mt-2 animated" data-animation="fadeInUp" data-animation-delay="150">
            <div class="card shadow-none bg-transparent h-100 border-light  bg-light shadow">
                <div class="card-body d-flex flex-column">
@@ -198,20 +198,40 @@
                </div>
            </div>
        </div>
-       <div class="col-12 col-md-4 mb-4 mt-2 animated" data-animation=" fadeInUp"data-animation-delay="150">
+       <div class="col-12 col-md-4 mb-4 mt-2 animated" data-animation="fadeInUp" data-animation-delay="150">
            <div class="card shadow-none bg-transparent h-100 border-light  bg-light shadow">
                <div class="card-body d-flex flex-column">
                    <blockquote class="blockquote mb-4 pb-2">
-                       <p class="mb-0 font-weight-bold">Techstars-Backed Alkemi Enters DeFi Race With $16 Million Liquidity Pool</p>
+                       <p class="mb-0 font-weight-bold">Why Outlier Ventures Invested in Alkemi</p>
                    </blockquote>
-                   <p class="card-text mb-3">A new type of decentralized finance (DeFi) app wants to boost crypto-market liquidity..</p>
+                   <p class="card-text mb-3">Investing in the liquidity super highway to power the next generation of capital markets, Outlier Ventures are proud to annouce.. </p>
                    <div class="w-100 pb-1"></div>
                    <div class="d-flex align-items-center mt-auto">
                      <div class="m-2">
-                         <footer class="blockquote-footer">Coinbase</footer>
+                         <footer class="blockquote-footer">Outlier</footer>
                      </div>
                        <div class="meta-item ml-auto">
-                           <a href="https://www.coindesk.com/techstars-backed-alkemi-enters-defi-race-with-16-million-liquidity-pool" class="stretched-link" target="_blank">
+                           <a href="https://outlierventures.io/outlier-ventures-invested-in-alkemi/" class="stretched-link" target="_blank">
+                               <i class="fas fa-link m-1"></i>Read more</a>
+                       </div>
+                   </div>
+               </div>
+           </div>
+       </div>
+       <div class="col-12 col-md-4 mb-4 mt-2 animated" data-animation="fadeInUp" data-animation-delay="300">
+           <div class="card shadow-none bg-transparent h-100 border-light  bg-light shadow">
+               <div class="card-body d-flex flex-column">
+                   <blockquote class="blockquote mb-4 pb-2">
+                       <p class="mb-0 font-weight-bold">Introduction to the Alkemi Network</p>
+                   </blockquote>
+                   <p class="card-text mb-3">Alkemi is an open prime platform, addressing a $4 billion immediate market opportunity to bridge the gap between traditional capital markets..</p>
+                   <div class="w-100 pb-1"></div>
+                   <div class="d-flex align-items-center mt-auto">
+                     <div class="m-2">
+                         <footer class="blockquote-footer">Medium</footer>
+                     </div>
+                       <div class="meta-item ml-auto">
+                           <a href="https://medium.com/alkemi/the-alkemi-network-7b78983ac0b0" class="stretched-link" target="_blank">
                                <i class="fas fa-link m-1"></i>Read more</a>
                        </div>
                    </div>
@@ -238,40 +258,20 @@
                </div>
            </div>
        </div>
-       <div class="col-12 col-md-4 mb-4 mt-2 animated" data-animation="fadeInUp" data-animation-delay="300">
+       <div class="col-12 col-md-4 mb-4 mt-2 animated" data-animation=" fadeInUp"data-animation-delay="300">
            <div class="card shadow-none bg-transparent h-100 border-light  bg-light shadow">
                <div class="card-body d-flex flex-column">
                    <blockquote class="blockquote mb-4 pb-2">
-                       <p class="mb-0 font-weight-bold">Why Outlier Ventures Invested in Alkemi</p>
+                       <p class="mb-0 font-weight-bold">Techstars-Backed Alkemi Enters DeFi Race With $16 Million Liquidity Pool</p>
                    </blockquote>
-                   <p class="card-text mb-3">Investing in the liquidity super highway to power the next generation of capital markets, Outlier Ventures are proud to annouce.. </p>
+                   <p class="card-text mb-3">A new type of decentralized finance (DeFi) app wants to boost crypto-market liquidity..</p>
                    <div class="w-100 pb-1"></div>
                    <div class="d-flex align-items-center mt-auto">
                      <div class="m-2">
-                         <footer class="blockquote-footer">Outlier</footer>
+                         <footer class="blockquote-footer">Coinbase</footer>
                      </div>
                        <div class="meta-item ml-auto">
-                           <a href="https://outlierventures.io/outlier-ventures-invested-in-alkemi/" class="stretched-link" target="_blank">
-                               <i class="fas fa-link m-1"></i>Read more</a>
-                       </div>
-                   </div>
-               </div>
-           </div>
-       </div>
-       <div class="col-12 col-md-4 mb-4 mt-2 animated" data-animation="fadeInUp" data-animation-delay="300">
-           <div class="card shadow-none bg-transparent h-100 border-light  bg-light shadow">
-               <div class="card-body d-flex flex-column">
-                   <blockquote class="blockquote mb-4 pb-2">
-                       <p class="mb-0 font-weight-bold">The Next Frontier of Capital Allocation</p>
-                   </blockquote>
-                   <p class="card-text mb-3">Alkemi is an API-based liquidity network. We are on a mission to bridge DeFi and CeFi with our flagship product, Alkemi Earn... </p>
-                   <div class="w-100 pb-1"></div>
-                   <div class="d-flex align-items-center mt-auto">
-                     <div class="m-2">
-                         <footer class="blockquote-footer">Medium</footer>
-                     </div>
-                       <div class="meta-item ml-auto">
-                           <a href="https://medium.com/alkemi/the-next-frontier-of-capital-allocation-7fc16aea64e9" class="stretched-link" target="_blank">
+                           <a href="https://www.coindesk.com/techstars-backed-alkemi-enters-defi-race-with-16-million-liquidity-pool" class="stretched-link" target="_blank">
                                <i class="fas fa-link m-1"></i>Read more</a>
                        </div>
                    </div>
