@@ -268,7 +268,7 @@
                    <div class="w-100 pb-1"></div>
                    <div class="d-flex align-items-center mt-auto">
                      <div class="m-2">
-                         <footer class="blockquote-footer">Coinbase</footer>
+                         <footer class="blockquote-footer">Coindesk</footer>
                      </div>
                        <div class="meta-item ml-auto">
                            <a href="https://www.coindesk.com/techstars-backed-alkemi-enters-defi-race-with-16-million-liquidity-pool" class="stretched-link" target="_blank">
