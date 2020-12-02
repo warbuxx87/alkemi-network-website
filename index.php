@@ -161,10 +161,10 @@
           <div class="col-12 col-md-4 mb-4 mt-2 animated" data-animation="fadeInUp" data-animation-delay="150">
               <div class="card shadow-none bg-transparent h-100 border-light  bg-light shadow">
                   <div class="card-body d-flex flex-column">
-                      <blockquote class="blockquote mb-4 pb-2">
+                      <blockquote class="blockquote mb-4 pb-1">
                           <p class="mb-0 font-weight-bold">The Next Frontier of Capital Allocation</p>
                       </blockquote>
-                      <p class="card-text mb-3">Alkemi is an API-based liquidity network. We are on a mission to bridge DeFi and CeFi with our flagship product, Alkemi Earn... </p>
+                      <p class="card-text mb-1">Alkemi is an API-based liquidity network. We are on a mission to bridge DeFi and CeFi..</p>
                       <div class="w-100 pb-1"></div>
                       <div class="d-flex align-items-center mt-auto">
                         <div class="m-2">
@@ -181,10 +181,10 @@
        <div class="col-12 col-md-4 mb-4 mt-2 animated" data-animation="fadeInUp" data-animation-delay="150">
            <div class="card shadow-none bg-transparent h-100 border-light  bg-light shadow">
                <div class="card-body d-flex flex-column">
-                   <blockquote class="blockquote mb-4 pb-2">
+                   <blockquote class="blockquote mb-4 pb-1">
                        <p class="mb-0 font-weight-bold">Alkemi Integrates with Chainlink</p>
                    </blockquote>
-                   <p class="card-text mb-3">Bringing additional security to its network of price data feeds, Alkemi has integrated with Chainlink to leverage its market-leading..</p>
+                   <p class="card-text mb-1">Bringing additional security to its network of price data feeds, Alkemi has integrated with Chainlink..</p>
                    <div class="w-100 pb-1"></div>
                   <div class="d-flex align-items-center mt-auto">
                      <div class="m-2">
@@ -201,10 +201,30 @@
        <div class="col-12 col-md-4 mb-4 mt-2 animated" data-animation="fadeInUp" data-animation-delay="150">
            <div class="card shadow-none bg-transparent h-100 border-light  bg-light shadow">
                <div class="card-body d-flex flex-column">
-                   <blockquote class="blockquote mb-4 pb-2">
+                   <blockquote class="blockquote mb-4 pb-1">
+                       <p class="mb-0 font-weight-bold">Shift Markets & Alkemi Announce Liquidity Partnership</p>
+                   </blockquote>
+                   <p class="card-text mb-1">Shift Markets and Alkemi are joining forces..</p>
+                   <div class="w-100 pb-1"></div>
+                  <div class="d-flex align-items-center mt-auto">
+                     <div class="m-2">
+                         <footer class="blockquote-footer">PR Newswire</footer>
+                     </div>
+                       <div class="meta-item ml-auto">
+                           <a href="https://www.prnewswire.com/news-releases/shift-markets--alkemi-announce-liquidity-partnership-300970179.html" class="stretched-link" target="_blank">
+                               <i class="fas fa-link m-1"></i>Read more</a>
+                       </div>
+                   </div>
+               </div>
+           </div>
+       </div>
+       <div class="col-12 col-md-4 mb-4 mt-2 animated" data-animation="fadeInUp" data-animation-delay="300">
+           <div class="card shadow-none bg-transparent h-100 border-light  bg-light shadow">
+               <div class="card-body d-flex flex-column">
+                   <blockquote class="blockquote mb-4 pb-1">
                        <p class="mb-0 font-weight-bold">Why Outlier Ventures Invested in Alkemi</p>
                    </blockquote>
-                   <p class="card-text mb-3">Investing in the liquidity super highway to power the next generation of capital markets, Outlier Ventures are proud to annouce.. </p>
+                   <p class="card-text mb-1">Investing in the liquidity super highway to power the next generation of capital markets.. </p>
                    <div class="w-100 pb-1"></div>
                    <div class="d-flex align-items-center mt-auto">
                      <div class="m-2">
@@ -221,10 +241,10 @@
        <div class="col-12 col-md-4 mb-4 mt-2 animated" data-animation="fadeInUp" data-animation-delay="300">
            <div class="card shadow-none bg-transparent h-100 border-light  bg-light shadow">
                <div class="card-body d-flex flex-column">
-                   <blockquote class="blockquote mb-4 pb-2">
+                   <blockquote class="blockquote mb-4 pb-1">
                        <p class="mb-0 font-weight-bold">Introduction to the Alkemi Network</p>
                    </blockquote>
-                   <p class="card-text mb-3">Alkemi is an open prime platform, addressing a $4 billion immediate market opportunity to bridge the gap between traditional capital markets..</p>
+                   <p class="card-text mb-1">Alkemi is an open prime platform, addressing a $4 billion immediate market opportunity..</p>
                    <div class="w-100 pb-1"></div>
                    <div class="d-flex align-items-center mt-auto">
                      <div class="m-2">
@@ -241,10 +261,10 @@
        <div class="col-12 col-md-4 mb-4 mt-2 animated" data-animation="fadeInUp" data-animation-delay="300">
            <div class="card shadow-none bg-transparent h-100 border-light  bg-light shadow">
                <div class="card-body d-flex flex-column">
-                   <blockquote class="blockquote mb-4 pb-2">
+                   <blockquote class="blockquote mb-4 pb-1">
                        <p class="mb-0 font-weight-bold">Techstars Mentor: Here’s Two Epic Companies from May’s Blockchain Demo Day</p>
                    </blockquote>
-                   <p class="card-text mb-3">Bridging the gap between traditional markets institutions and decentralized liquidity..</p>
+                   <p class="card-text mb-1">Bridging the gap between traditional markets..</p>
                    <div class="w-100 pb-1"></div>
                   <div class="d-flex align-items-center mt-auto">
                      <div class="m-2">
@@ -261,10 +281,10 @@
        <div class="col-12 col-md-4 mb-4 mt-2 animated" data-animation=" fadeInUp"data-animation-delay="300">
            <div class="card shadow-none bg-transparent h-100 border-light  bg-light shadow">
                <div class="card-body d-flex flex-column">
-                   <blockquote class="blockquote mb-4 pb-2">
+                   <blockquote class="blockquote mb-4 pb-1">
                        <p class="mb-0 font-weight-bold">Techstars-Backed Alkemi Enters DeFi Race With $16 Million Liquidity Pool</p>
                    </blockquote>
-                   <p class="card-text mb-3">A new type of decentralized finance (DeFi) app wants to boost crypto-market liquidity..</p>
+                   <p class="card-text mb-1">A new type of decentralized finance (DeFi) app..</p>
                    <div class="w-100 pb-1"></div>
                    <div class="d-flex align-items-center mt-auto">
                      <div class="m-2">
