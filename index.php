@@ -162,6 +162,26 @@
               <div class="card shadow-none bg-transparent h-100 border-light  bg-light shadow">
                   <div class="card-body d-flex flex-column">
                       <blockquote class="blockquote mb-4 pb-1">
+                          <p class="mb-0 font-weight-bold">Dear CeFi Pragmatist: We Hear You</p>
+                      </blockquote>
+                      <p class="card-text mb-1">Crossing the Crypto Chasm with Alkemi Network..</p>
+                      <div class="w-100 pb-1"></div>
+                      <div class="d-flex align-items-center mt-auto">
+                        <div class="m-2">
+                            <footer class="blockquote-footer">Medium</footer>
+                        </div>
+                          <div class="meta-item ml-auto">
+                              <a href="https://medium.com/alkemi/dear-cefi-pragmatist-we-hear-you-891ba9ce74f8" class="stretched-link" target="_blank">
+                                  <i class="fas fa-link m-1"></i>Read more</a>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+          </div>
+          <div class="col-12 col-md-4 mb-4 mt-2 animated" data-animation="fadeInUp" data-animation-delay="150">
+              <div class="card shadow-none bg-transparent h-100 border-light  bg-light shadow">
+                  <div class="card-body d-flex flex-column">
+                      <blockquote class="blockquote mb-4 pb-1">
                           <p class="mb-0 font-weight-bold">The Next Frontier of Capital Allocation</p>
                       </blockquote>
                       <p class="card-text mb-1">Alkemi is an API-based liquidity network. We are on a mission to bridge DeFi and CeFi..</p>
@@ -198,7 +218,7 @@
                </div>
            </div>
        </div>
-       <div class="col-12 col-md-4 mb-4 mt-2 animated" data-animation="fadeInUp" data-animation-delay="150">
+       <div class="col-12 col-md-4 mb-4 mt-2 animated" data-animation="fadeInUp" data-animation-delay="300">
            <div class="card shadow-none bg-transparent h-100 border-light  bg-light shadow">
                <div class="card-body d-flex flex-column">
                    <blockquote class="blockquote mb-4 pb-1">
@@ -258,7 +278,7 @@
                </div>
            </div>
        </div>
-       <div class="col-12 col-md-4 mb-4 mt-2 animated" data-animation="fadeInUp" data-animation-delay="300">
+       <div class="col-12 col-md-4 mb-4 mt-2 animated" data-animation="fadeInUp" data-animation-delay="450">
            <div class="card shadow-none bg-transparent h-100 border-light  bg-light shadow">
                <div class="card-body d-flex flex-column">
                    <blockquote class="blockquote mb-4 pb-1">
@@ -278,7 +298,7 @@
                </div>
            </div>
        </div>
-       <div class="col-12 col-md-4 mb-4 mt-2 animated" data-animation=" fadeInUp"data-animation-delay="300">
+       <div class="col-12 col-md-4 mb-4 mt-2 animated" data-animation=" fadeInUp"data-animation-delay="450">
            <div class="card shadow-none bg-transparent h-100 border-light  bg-light shadow">
                <div class="card-body d-flex flex-column">
                    <blockquote class="blockquote mb-4 pb-1">
