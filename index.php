@@ -22,6 +22,7 @@
     <link rel="manifest" href="./assets/images/favicon/manifest.json">
     <meta name="msapplication-TileColor" content="#ffffff">
     <meta name="msapplication-TileImage" content="./assets/images/favicon/ms-icon-144x144.png">
+    <meta name="google-site-verification" content="RhZz8sCuZ-jHfXOCiF3zfO0GsaszXXXwR4XW-f5E9w4" />
     <meta name="theme-color" content="#ffffff">
 
     <!-- Required Meta Tags -->
