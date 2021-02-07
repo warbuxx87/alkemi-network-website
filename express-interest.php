@@ -1072,7 +1072,7 @@
         </li>
         <li class="form-line jf-required form-field-hidden" style="display:none;" data-type="control_textbox" id="id_8">
           <label class="form-label form-label-top form-label-auto" id="label_8" for="input_8">
-            Name of organisation / firm
+            Name of organization / firm
             <span class="form-required">
               *
             </span>
@@ -1278,7 +1278,7 @@
         <li class="form-line" data-type="control_text" id="id_36">
           <div id="cid_36" class="form-input-wide" data-layout="full">
             <div id="text_36" class="form-html" data-component="text">
-              <p>By submitting this form, the sender indicates an interest in participating in future equity tranche events at Alkemi Network. This expression of interest is in no way legally binding.<br /> <br />Once received, a dedicated member of our team will respond and help answer any additional questions. We may request further information.<br /><br />We endeavor to reply to every communication as promptly as possible. Please be advised, this may take longer than normal due to a high number of enquiries at present.<br /><br /></p>
+              <p>By submitting this form, the sender indicates an interest in participating in future equity tranche events at Alkemi Network. This expression of interest is in no way legally binding.<br /> <br />Once received, a dedicated member of our team will respond and help answer any additional questions. We may request further information.<br /><br />We endeavor to reply to every communication as promptly as possible. Please be advised, this may take longer than normal due to a high number of inquiries at present.<br /><br /></p>
             </div>
           </div>
         </li>
