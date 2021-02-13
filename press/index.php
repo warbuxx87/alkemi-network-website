@@ -170,11 +170,11 @@
 						<p><strong>Ben Cooper</strong><br>Co-founder, Director UI/UX & Brand</p>
             <p><strong>Brian Mahoney</strong><br>Co-Founder, CSO</p>
 						<p><strong>Engin Erdogan</strong><br>Head of Product</p>
+						<p><strong>Elliott Brown </strong><br>Development Manager</p>
 						<p><strong>Zakarya Laaliou</strong><br>Senior Developer</p>
-						<p><strong>Jonathan Ip</strong><br>General Counsel</p>
 						<p><strong>Raghu Raaman Thiyagharajan </strong><br>Senior Smart Contract Developer</p>
-				   	<p><strong>Elliott Brown </strong><br>Senior Smart Contract Developer</p>
 						<p><strong>Max Luck-Hille </strong><br>Product Marketing and Communication Manager</p>
+						<p><strong>Jonathan Ip</strong><br>General Counsel</p>
 					</div>
 					<div class="uk-width-medium-1-2">
 						<h2 id="contact">Contact</h2>
