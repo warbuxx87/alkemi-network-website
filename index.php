@@ -142,8 +142,7 @@
             <div class="col-12 col-xl-8 mt-8">
               <h2 class="mb-5 animated" data-animation="fadeInUp" data-animation-delay="300">Our Solution</h2>
               <h5 class="mb-3 animated font-weight-bold" data-animation="fadeInUp" data-animation-delay="300">An API-based platform facilitating turnkey access to DeFi liquidity.</h5>
-              <h6 class="animated lighttext" data-animation="fadeInUp" data-animation-delay="300">Our network’s flagship product, Alkemi Earn, is a permissioned liquidity pool where users can borrow/lend on 5 core DeFi markets with KYC/whitelist functionality (and bootstrap liquidity via our
-               own AMM). As of now, Alkemi Earn has three ways the customer can interact with it: 1) front end, 2) API, and 3) via whitelabel.</h6>
+              <h6 class="animated lighttext" data-animation="fadeInUp" data-animation-delay="300">Alkemi is an institution-grade liquidity network run on the Ethereum blockchain. We solve the capital, control, and connectivity problems preventing CeFi from entering DeFi by providing compliant, turnkey access to ERC-20 compatible digital asset markets including ETH, WBTC and stablecoins. Our flagship protocol, Alkemi Earn (live on Mainnet), is a permissioned liquidity pool where trusted counterparties can borrow and lend programmatically</h6>
             </div>
             <div class="col-12 col-xl-8 mt-8">
               <h2 class="mb-5 animated" data-animation="fadeInUp" data-animation-delay="450">Market Focus</h2>
@@ -429,7 +428,7 @@
                 </a>
               </li>
             </ul>
-            <p class="mb-0">© 2020 Alkemi - All Rights Reserved</p>
+            <p class="mb-0">© 2021 Alkemi - All Rights Reserved</p>
           </div>
         </div>
       </div>
@@ -447,7 +446,7 @@
 
     <!-- Fullpage - Copyright -->
     <div class="ln-copyright text-right">
-      <p>© 2020 Alkemi - All Rights Reserved</p>
+      <p>© 2021 Alkemi - All Rights Reserved</p>
     </div>
 
     <!-- Libs JS -->

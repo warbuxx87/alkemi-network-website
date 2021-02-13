@@ -79,9 +79,7 @@
 					<div class="uk-width-medium-4-6">
 						<h2 id="overview">Overview</h2>
 						<p>
-							Alkemi is a business-to-contract network that bridges Decentralized Finance ('DeFi') to Centralized Institutions ('CeFi'). We are fostering the next stage of growth for decentralized finance by connecting these bifurcated markets. We unlock centralized liquidity through trust, composability, and transparency.</p>
-
-	           <p>Our pooled liquidity platform facilitates secure capital flow and tooling for rapid and agile adaptation to DeFi. With our network's flagship product, Alkemi Earn, we optimize DeFi access for our partners within their existing platforms while seamlessly adapting operational workflows involving risk management, compliance, and strategy.
+							Alkemi is an institution-grade liquidity network run on the Ethereum blockchain. We solve the capital, control, and connectivity problems preventing CeFi from entering DeFi by providing compliant, turnkey access to ERC-20 compatible digital asset markets including ETH, WBTC and stablecoins.</p> <p>Our flagship protocol, Alkemi Earn (live on Mainnet), is a permissioned liquidity pool where trusted counterparties can borrow and lend programmatically</p>
 						</p>
 					</div>
 				</div>
@@ -175,7 +173,8 @@
 						<p><strong>Zakarya Laaliou</strong><br>Senior Developer</p>
 						<p><strong>Jonathan Ip</strong><br>General Counsel</p>
 						<p><strong>Raghu Raaman Thiyagharajan </strong><br>Senior Smart Contract Developer</p>
-
+				   	<p><strong>Elliott Brown </strong><br>Senior Smart Contract Developer</p>
+						<p><strong>Max Luck-Hille </strong><br>Product Marketing and Communication Manager</p>
 					</div>
 					<div class="uk-width-medium-1-2">
 						<h2 id="contact">Contact</h2>
