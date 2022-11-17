@@ -286,44 +286,14 @@
             </div>
   
             <div class="contact-form" data-aos="fade-up" data-aos-delay="200">
-              <form class="mb-0" id="cf" name="cf" action="include/sendemail.php" method="post" autocomplete="off">
-                <div class="form-row">
-
-                  <div class="form-process"></div>
-
-                  <div class="col-md-6">
-                    <div class="form-group">
-                      <input type="text" id="cf-name" name="cf-name" placeholder="Enter your name" class="form-control required">
-                    </div>
-                  </div>
-
-                  <div class="col-md-6">
-                    <div class="form-group">
-                      <input type="email" id="cf-email" name="cf-email" placeholder="Enter your email address" class="form-control required">
-                    </div>
-                  </div>
-
-                  <div class="col-12">
-                    <div class="form-group">
-                      <input type="text" id="cf-subject" name="cf-subject" placeholder="Subject (Optional)" class="form-control">
-                    </div>
-                  </div>
-
-                  <div class="col-12 mb-4">
-                    <div class="form-group">
-                      <textarea name="cf-message" id="cf-message" placeholder="Message" class="form-control required" rows="7"></textarea>
-                    </div>
-                  </div>
-
-                  <div class="col-12 d-none">
-                    <input type="text" id="cf-botcheck" name="cf-botcheck" value="" class="form-control" />
-                  </div>
-
-                  <div class="col-12 text-center">
-                    <button class="btn btn-primary" type="submit" id="cf-submit" name="cf-submit">Send Message</button>
-                  </div>
-
-                  <input type="hidden" name="prefix" value="cf-">
+       <script charset="utf-8" type="text/javascript" src="//js.hsforms.net/forms/embed/v2.js"></script>
+<script>
+  hbspt.forms.create({
+    region: "na1",
+    portalId: "1948713",
+    formId: "0587c3fa-0e43-45db-b057-be838e4ce62b"
+  });
+</script>
 
                 </div>
               </form>
