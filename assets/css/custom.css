@@ -1,29 +1,8 @@
-﻿.blockquote-footer {
-  font-size: 13px !important;
-  color:#ffffff !important;
-}
+﻿/* Place Your Custom Styles Here */
 
-.border-light {
-  border-color: #ffffff91 !important;
+.bg-primary {
+  background-color: #17177c !important;
 }
-
-.card-text {
-  color: #ffffffc7 !important;
-}
-
-.card:hover{
-    background-color: #fbfaff0a !important;
-}
-
-.lighttext{
-    color: #ffffffcc !important;
-}
-
-.card a {
-  color: #ffffff !important;
-  font-size: 13px !important;
-}
-
-.navbar-nav {
-  font-size: 1rem !important;
+.img-fluid  {
+	max-width: 140px !important;
 }

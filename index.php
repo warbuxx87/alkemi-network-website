@@ -1,52 +1,37 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en-US" class="no-js">
   <head>
 
     <!-- Title -->
-    <title>Alkemi | Defi for CeFi</title>
-
-     <!-- Favicon -->
-    <link rel="apple-touch-icon" sizes="57x57" href="./assets/images/favicon/apple-icon-57x57.png">
-    <link rel="apple-touch-icon" sizes="60x60" href="./assets/images/favicon/apple-icon-60x60.png">
-    <link rel="apple-touch-icon" sizes="72x72" href="./assets/images/favicon/apple-icon-72x72.png">
-    <link rel="apple-touch-icon" sizes="76x76" href="./assets/images/favicon/apple-icon-76x76.png">
-    <link rel="apple-touch-icon" sizes="114x114" href="./assets/images/favicon/apple-icon-114x114.png">
-    <link rel="apple-touch-icon" sizes="120x120" href="./assets/images/favicon/apple-icon-120x120.png">
-    <link rel="apple-touch-icon" sizes="144x144" href="./assets/images/favicon/apple-icon-144x144.png">
-    <link rel="apple-touch-icon" sizes="152x152" href="./assets/images/favicon/apple-icon-152x152.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="./assets/images/favicon/apple-icon-180x180.png">
-    <link rel="icon" type="image/png" sizes="192x192"  href="./assets/images/favicon/android-icon-192x192.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="96x96" href="./assets/images/favicon/favicon-96x96.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="./assets/images/favicon/favicon-16x16.png">
-    <link rel="manifest" href="./assets/images/favicon/manifest.json">
-    <meta name="msapplication-TileColor" content="#ffffff">
-    <meta name="msapplication-TileImage" content="./assets/images/favicon/ms-icon-144x144.png">
-    <meta name="google-site-verification" content="RhZz8sCuZ-jHfXOCiF3zfO0GsaszXXXwR4XW-f5E9w4" />
-    <meta name="theme-color" content="#ffffff">
+    <title>Alkemi Ai - Bridging DeFi to CeFi</title>
 
     <!-- Required Meta Tags -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="Alkemi bridging decentralized finance and centralized institutions">
+    <meta name="description" content="Alkemi Ai - Bridging DeFi to CeFi">
 
     <!-- Libs CSS -->
-    <link rel="stylesheet" href="assets/vendor/fullPage.js/dist/jquery.fullpage.min.css" type="text/css">
-    <link rel="stylesheet" href="assets/vendor/animate.css/animate.min.css" type="text/css">
+    <link rel="stylesheet" href="assets/vendor/bootstrap/dist/css/bootstrap.min.css" type="text/css">
     <link rel="stylesheet" href="assets/vendor/font-awesome/css/all.min.css" type="text/css">
     <link rel="stylesheet" href="assets/vendor/themify-icons/css/themify-icons.css" type="text/css">
+    <link rel="stylesheet" href="assets/vendor/slick/slick.min.css" type="text/css">
+    <link rel="stylesheet" href="assets/vendor/vegas/vegas.min.css">
+    <link rel="stylesheet" href="assets/vendor/featherlight/featherlight.min.css" type="text/css">
+    <link rel="stylesheet" href="assets/vendor/featherlight/featherlight.gallery.min.css" type="text/css">
+    <link rel="stylesheet" href="assets/vendor/aos/dist/aos.css" type="text/css">
 
     <!-- Fonts -->
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,700%7CMontserrat:200,300,400,500,700&display=swap">
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
 
     <!-- Theme CSS -->
     <link rel="stylesheet" href="assets/css/theme.css">
+    <link rel="stylesheet" href="assets/css/utilities.css">
 
     <!-- Custom CSS -->
     <link rel="stylesheet" href="assets/css/custom.css">
 
   </head>
-  <body class="layout-boxed">
+  <body class="home-layout-center" data-spy="scroll" data-target="#siteMenuBody" data-offset="0">
 
     <!-- Loader -->
     <div class="loader bg-dark">
@@ -55,412 +40,340 @@
       </div>
     </div>
 
-    <div id="top"></div>
-
-    <!-- Site navigation -->
-    <nav class="site-navbar site-navbar-transparent navbar navbar-expand-lg navbar-light fixed-top bg-black shadow-light p-lg-4" data-navbar-base="navbar-dark" data-navbar-toggled="navbar-dark" data-navbar-scrolled="navbar-dark">
-
-      <!-- Brand -->
-      <a class="navbar-brand" href="#">
-        <img src="assets/images/logo.svg" class="navbar-brand-img" alt="">
-      </a>
-
-      <!-- Toggler -->
-      <button class="navbar-toggler-alternative" type="button" data-toggle="collapse" data-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-alternative-icon"></span>
-      </button>
-
-      <!-- Collapse -->
-      <div class="collapse navbar-collapse" id="navbarCollapse">
-
-        <!-- Navigation -->
-        <ul class="navbar-nav ml-auto" id="navigation">
-          <li class="nav-item active" data-menuanchor="home">
-            <a class="nav-link" href="#home">Home</a>
-          </li>
-          <li class="nav-item" data-menuanchor="our-mission">
-            <a class="nav-link" href="#our-mission">Our mission</a>
-          </li>
-          <li class="nav-item" data-menuanchor="articles">
-            <a class="nav-link" href="#articles">Articles</a>
-          </li>
-          <li class="nav-item" data-menuanchor="contact">
-            <a class="nav-link" href="#contact">Contact</a>
-          </li>
-        </ul>
-        <!-- Button -->
-        <a class="btn btn-soft-white d-block d-lg-none d-xl-inline-block mb-3 mb-lg-0 ml-lg-3 w-100 w-lg-auto" href="https://alkemi.network/press/"  data-on-navbar-light="btn-soft-secondary" data-on-navbar-dark="btn-soft-white">Press Kit</a>
-      </div>
-    </nav>
-
-    <!-- Back To Top Button -->
-    <a href="#top" class="backtotop">
-      <span>Back To Top</span>
-      <i class="fas fa-angle-up"></i>
+    <!-- Site Logo -->
+    <a href="#home" class="site-logo site-logo-light mt-4 mt-lg-5 ml-4 ml-lg-5" data-menu-base="site-logo-light" data-menu-scrolled="bg-white shadow-dark-lg site-logo-dark">
+      <img src="assets/images/alkemi-logo-white.svg" class="site-logo-img-light" alt="">
+      <img src="assets/images/logo-dark.png" class="site-logo-img-dark" alt="">
     </a>
 
-    <!-- Global overlay -->
-    <div class="overlay overlay-global">
-      <div class="overlay-inner" data-gradient-bg="[['#3809BC','#000B43'],['#3809BC','#3809BC'],['#000B43','#3809BC']]"></div>
-    </div>
+    <!-- Site Menu -->
+    <nav class="site-menu mt-4 mt-lg-5 mr-4 mr-lg-5">
+      <div class="d-flex mb-4">
 
-    <!-- Scroll progress -->
-    <div class="scroll-progress">
-      <div class="sp-left">
-        <div class="sp-inner"></div>
-        <div class="sp-inner progress"></div>
+        <!-- Button - Close -->
+        <a href="#home" class="btn-close scrollto btn btn-icon btn-white shadow-dark-lg mr-4" tabindex="-1">
+          <svg class="btn-icon-inner" width="2em" height="2em" viewBox="0 0 16 16" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path fill-rule="evenodd" d="M10.146 4.646a.5.5 0 0 1 .708 0l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L12.793 8l-2.647-2.646a.5.5 0 0 1 0-.708z"/>
+            <path fill-rule="evenodd" d="M6 8a.5.5 0 0 1 .5-.5H13a.5.5 0 0 1 0 1H6.5A.5.5 0 0 1 6 8zm-2.5 6a.5.5 0 0 1-.5-.5v-11a.5.5 0 0 1 1 0v11a.5.5 0 0 1-.5.5z"/>
+          </svg>
+        </a>
+        </button>
+
       </div>
-      <div class="sp-right">
-        <div class="sp-inner"></div>
-        <div class="sp-inner progress"></div>
-      </div>
-    </div>
 
-    <!-- Fullpage content -->
-    <div class="ln-fullpage" data-navigation="true">
-   <!--Home Page-->
-      <section class="ln-section d-flex min-vh-100" data-anchor="home" data-tooltip="Home" data-overlay-color="#00050e" data-overlay-opacity="50">
-        <div class="container align-self-center text-center text-white">
-          <div class="row">
-            <div class="col-12 col-xl-9 mx-auto">
-
-              <h1 class="mb-4 animated" data-animation="fadeInUp">DeFi for CeFi</h6>
-              <h6 class="mb-7 letterspacing animated" data-animation="fadeInUp" data-animation-delay="200">Decentralized Finance for Centralized Institutions</h6>
-            </div>
-          </div>
-        </div>
-        <div class="icon-scroll mb-10"></div>
-      </section>
-     <!-- About Us Section -->
-      <section class="ln-section d-xl-flex " data-anchor="our-mission" data-tooltip="Our mission" data-overlay-color="#00050e" data-overlay-opacity="90">
-        <div class="container align-self-xl-center text-white">
-          <div class="row">
-            <div class="col-12 col-xl-8">
-              <h2 class="mb-5 animated" data-animation="fadeInUp" data-animation-delay="150">The Problem</h2>
-              <h6 class="animated lighttext" data-animation="fadeInUp" data-animation-delay="150">Unlocking web 3.0 value transfer for the web 2.0 CeFi user, thus eliminating the fragmented distinction between the two user experiences.</h6>
-            </div>
-            <div class="col-12 col-xl-8 mt-8">
-              <h2 class="mb-5 animated" data-animation="fadeInUp" data-animation-delay="300">Our Solution</h2>
-              <h5 class="mb-3 animated font-weight-bold" data-animation="fadeInUp" data-animation-delay="300">An API-based platform facilitating turnkey access to DeFi liquidity.</h5>
-              <h6 class="animated lighttext" data-animation="fadeInUp" data-animation-delay="300">Alkemi is an institution-grade liquidity network run on the Ethereum blockchain. We solve the capital, control, and connectivity problems preventing CeFi from entering DeFi by providing compliant, turnkey access to ERC-20 compatible digital asset markets including ETH, WBTC and stablecoins. Our flagship protocol, Alkemi Earn (live on Mainnet), is a permissioned liquidity pool where trusted counterparties can borrow and lend programmatically</h6>
-            </div>
-            <div class="col-12 col-xl-8 mt-8">
-              <h2 class="mb-5 animated" data-animation="fadeInUp" data-animation-delay="450">Market Focus</h2>
-              <h6 class="mb-4 animated lighttext" data-animation="fadeInUp" data-animation-delay="450">We sit in between (and serve) ‘DeFi’ Protocols and ‘’CeFi’ Institutions - bridging the two sides via our permissioned liquidity pool and omnibus asset management experience.</h6>
-            </div>
-          </div>
-        </div>
-      </section>
-        <!-- Blog Section -->
-      <section class="ln-section d-xl-flex " data-anchor="articles" data-tooltip="Our mission" data-overlay-color="#00050e" data-overlay-opacity="90">
-        <div class="container align-self-xl-center text-white">
-          <div class="row">
-          <div class="col-12">
-            <h2 class="mb-5 animated" data-animation="fadeInUp">Articles</h2>
-        <div class="row d-flex ">
-          <div class="col-12 col-md-4 mb-4 mt-2 animated" data-animation="fadeInUp" data-animation-delay="150">
-              <div class="card shadow-none bg-transparent h-100 border-light  bg-light shadow">
-                  <div class="card-body d-flex flex-column">
-                      <blockquote class="blockquote mb-4 pb-1">
-                          <p class="mb-0 font-weight-bold">Dear CeFi Pragmatist: We Hear You</p>
-                      </blockquote>
-                      <p class="card-text mb-1">Crossing the Crypto Chasm with Alkemi Network..</p>
-                      <div class="w-100 pb-1"></div>
-                      <div class="d-flex align-items-center mt-auto">
-                        <div class="m-2">
-                            <footer class="blockquote-footer">Medium</footer>
-                        </div>
-                          <div class="meta-item ml-auto">
-                              <a href="https://medium.com/alkemi/dear-cefi-pragmatist-we-hear-you-891ba9ce74f8" class="stretched-link" target="_blank">
-                                  <i class="fas fa-link m-1"></i>Read more</a>
-                          </div>
-                      </div>
-                  </div>
-              </div>
-          </div>
-          <div class="col-12 col-md-4 mb-4 mt-2 animated" data-animation="fadeInUp" data-animation-delay="150">
-              <div class="card shadow-none bg-transparent h-100 border-light  bg-light shadow">
-                  <div class="card-body d-flex flex-column">
-                      <blockquote class="blockquote mb-4 pb-1">
-                          <p class="mb-0 font-weight-bold">The Next Frontier of Capital Allocation</p>
-                      </blockquote>
-                      <p class="card-text mb-1">Alkemi is an API-based liquidity network. We are on a mission to bridge DeFi and CeFi..</p>
-                      <div class="w-100 pb-1"></div>
-                      <div class="d-flex align-items-center mt-auto">
-                        <div class="m-2">
-                            <footer class="blockquote-footer">Medium</footer>
-                        </div>
-                          <div class="meta-item ml-auto">
-                              <a href="https://medium.com/alkemi/the-next-frontier-of-capital-allocation-7fc16aea64e9" class="stretched-link" target="_blank">
-                                  <i class="fas fa-link m-1"></i>Read more</a>
-                          </div>
-                      </div>
-                  </div>
-              </div>
-          </div>
-       <div class="col-12 col-md-4 mb-4 mt-2 animated" data-animation="fadeInUp" data-animation-delay="150">
-           <div class="card shadow-none bg-transparent h-100 border-light  bg-light shadow">
-               <div class="card-body d-flex flex-column">
-                   <blockquote class="blockquote mb-4 pb-1">
-                       <p class="mb-0 font-weight-bold">Alkemi Integrates with Chainlink</p>
-                   </blockquote>
-                   <p class="card-text mb-1">Bringing additional security to its network of price data feeds, Alkemi has integrated with Chainlink..</p>
-                   <div class="w-100 pb-1"></div>
-                  <div class="d-flex align-items-center mt-auto">
-                     <div class="m-2">
-                         <footer class="blockquote-footer">Medium</footer>
-                     </div>
-                       <div class="meta-item ml-auto">
-                           <a href="https://medium.com/alkemi/alkemi-integrates-with-chainlink-43c442fc3b27" class="stretched-link" target="_blank">
-                               <i class="fas fa-link m-1"></i>Read more</a>
-                       </div>
-                   </div>
-               </div>
-           </div>
-       </div>
-       <div class="col-12 col-md-4 mb-4 mt-2 animated" data-animation="fadeInUp" data-animation-delay="300">
-           <div class="card shadow-none bg-transparent h-100 border-light  bg-light shadow">
-               <div class="card-body d-flex flex-column">
-                   <blockquote class="blockquote mb-4 pb-1">
-                       <p class="mb-0 font-weight-bold">Shift Markets & Alkemi Announce Liquidity Partnership</p>
-                   </blockquote>
-                   <p class="card-text mb-1">Shift Markets and Alkemi are joining forces..</p>
-                   <div class="w-100 pb-1"></div>
-                  <div class="d-flex align-items-center mt-auto">
-                     <div class="m-2">
-                         <footer class="blockquote-footer">PR Newswire</footer>
-                     </div>
-                       <div class="meta-item ml-auto">
-                           <a href="https://www.prnewswire.com/news-releases/shift-markets--alkemi-announce-liquidity-partnership-300970179.html" class="stretched-link" target="_blank">
-                               <i class="fas fa-link m-1"></i>Read more</a>
-                       </div>
-                   </div>
-               </div>
-           </div>
-       </div>
-       <div class="col-12 col-md-4 mb-4 mt-2 animated" data-animation="fadeInUp" data-animation-delay="300">
-           <div class="card shadow-none bg-transparent h-100 border-light  bg-light shadow">
-               <div class="card-body d-flex flex-column">
-                   <blockquote class="blockquote mb-4 pb-1">
-                       <p class="mb-0 font-weight-bold">Why Outlier Ventures Invested in Alkemi</p>
-                   </blockquote>
-                   <p class="card-text mb-1">Investing in the liquidity super highway to power the next generation of capital markets.. </p>
-                   <div class="w-100 pb-1"></div>
-                   <div class="d-flex align-items-center mt-auto">
-                     <div class="m-2">
-                         <footer class="blockquote-footer">Outlier</footer>
-                     </div>
-                       <div class="meta-item ml-auto">
-                           <a href="https://outlierventures.io/outlier-ventures-invested-in-alkemi/" class="stretched-link" target="_blank">
-                               <i class="fas fa-link m-1"></i>Read more</a>
-                       </div>
-                   </div>
-               </div>
-           </div>
-       </div>
-       <div class="col-12 col-md-4 mb-4 mt-2 animated" data-animation="fadeInUp" data-animation-delay="300">
-           <div class="card shadow-none bg-transparent h-100 border-light  bg-light shadow">
-               <div class="card-body d-flex flex-column">
-                   <blockquote class="blockquote mb-4 pb-1">
-                       <p class="mb-0 font-weight-bold">Introduction to the Alkemi Network</p>
-                   </blockquote>
-                   <p class="card-text mb-1">Alkemi is an open prime platform, addressing a $4 billion immediate market opportunity..</p>
-                   <div class="w-100 pb-1"></div>
-                   <div class="d-flex align-items-center mt-auto">
-                     <div class="m-2">
-                         <footer class="blockquote-footer">Medium</footer>
-                     </div>
-                       <div class="meta-item ml-auto">
-                           <a href="https://medium.com/alkemi/the-alkemi-network-7b78983ac0b0" class="stretched-link" target="_blank">
-                               <i class="fas fa-link m-1"></i>Read more</a>
-                       </div>
-                   </div>
-               </div>
-           </div>
-       </div>
-       <div class="col-12 col-md-4 mb-4 mt-2 animated" data-animation="fadeInUp" data-animation-delay="450">
-           <div class="card shadow-none bg-transparent h-100 border-light  bg-light shadow">
-               <div class="card-body d-flex flex-column">
-                   <blockquote class="blockquote mb-4 pb-1">
-                       <p class="mb-0 font-weight-bold">Techstars Mentor: Here’s Two Epic Companies from May’s Blockchain Demo Day</p>
-                   </blockquote>
-                   <p class="card-text mb-1">Bridging the gap between traditional markets..</p>
-                   <div class="w-100 pb-1"></div>
-                  <div class="d-flex align-items-center mt-auto">
-                     <div class="m-2">
-                         <footer class="blockquote-footer">Medium</footer>
-                     </div>
-                       <div class="meta-item ml-auto">
-                           <a href="https://medium.com/decentranet/im-a-techstars-mentor-here-s-two-epic-companies-from-may-s-blockchain-demo-day-cebd09a797d8" class="stretched-link" target="_blank">
-                               <i class="fas fa-link m-1"></i>Read more</a>
-                       </div>
-                   </div>
-               </div>
-           </div>
-       </div>
-       <div class="col-12 col-md-4 mb-4 mt-2 animated" data-animation=" fadeInUp"data-animation-delay="450">
-           <div class="card shadow-none bg-transparent h-100 border-light  bg-light shadow">
-               <div class="card-body d-flex flex-column">
-                   <blockquote class="blockquote mb-4 pb-1">
-                       <p class="mb-0 font-weight-bold">Techstars-Backed Alkemi Enters DeFi Race With $16 Million Liquidity Pool</p>
-                   </blockquote>
-                   <p class="card-text mb-1">A new type of decentralized finance (DeFi) app..</p>
-                   <div class="w-100 pb-1"></div>
-                   <div class="d-flex align-items-center mt-auto">
-                     <div class="m-2">
-                         <footer class="blockquote-footer">Coindesk</footer>
-                     </div>
-                       <div class="meta-item ml-auto">
-                           <a href="https://www.coindesk.com/techstars-backed-alkemi-enters-defi-race-with-16-million-liquidity-pool" class="stretched-link" target="_blank">
-                               <i class="fas fa-link m-1"></i>Read more</a>
-                       </div>
-                   </div>
-               </div>
-           </div>
-       </div>
-          </div>
-         </div>
-        </div>
-      </section>
-        <!-- Contact US Section -->
-      <section class="ln-section d-xl-flex " data-anchor="contact" data-tooltip="Contact" data-overlay-color="#00050e" data-overlay-opacity="90">
-        <div class="container align-self-center text-white">
-          <div class="row mb-7">
-            <div class="col-12 col-xl-6">
-              <h2 class="mb-5 animated" data-animation="fadeInUp">Contact Us</h2>
-              <p class="animated" data-animation="fadeInUp" data-animation-delay="150">Want to know more about us? Give us a call or drop us an email and we will get back to you as soon as we can.</p>
-            </div>
-          </div>
-          <div class="row">
-             <div class="col-12 col-lg-5 mb-8 mb-lg-0">
-               <div class="row">
-
-                 <div class="col-12 col-md-4 col-lg-6 animated" data-animation="fadeInUp" data-animation-delay="150">
-                   <div class="icon-5x mb-4">
-                     <i class="ti-email"></i>
-                   </div>
-                   <p class="mb-0"><a href="mailto:hello@alkemi.ai<" class="text-white">hello@alkemi.ai</a></p>
-                 </div>
-
-                 <div class="col-12 col-md-4 col-lg-6 mb-8 mb-md-0 mb-lg-5 animated" data-animation="fadeInUp" data-animation-delay="150">
-                   <div class="icon-5x mb-4">
-                     <i class="ti-location-pin"></i>
-                   </div>
-                   <p class="mb-0">New York, Toronto</p>
-                 </div>
-
-               </div>
-             </div>
-             <div class="col-8 col-lg-8 animated" data-animation="fadeInUp" data-animation-delay="150">
-               <div class="contact-form">
-                 <form class="mb-0" name="contact" action="https://formspree.io/f/mlebbodp" method="post" autocomplete="off" id="my-form">
-                   <div class="form-row">
-
-                     <div class="col-12 col-md-6">
-                       <div class="form-group">
-                         <input type="text" id="cf-name" name="cf-name" placeholder="Enter your name" class="form-control required">
-                       </div>
-                     </div>
-
-                     <div class="col-12 col-md-6">
-                       <div class="form-group">
-                         <input type="email" id="cf-email" name="cf-email" placeholder="Enter your email address" class="form-control required">
-                       </div>
-                     </div>
-
-                     <div class="col-12">
-                       <div class="form-group">
-                         <input type="text" id="cf-subject" name="cf-subject" placeholder="Subject (Optional)" class="form-control">
-                       </div>
-                     </div>
-
-                     <div class="col-12 mb-4">
-                       <div class="form-group">
-                         <textarea name="cf-message" id="cf-message" placeholder="Your Message Here" class="form-control required" rows="7"></textarea>
-                       </div>
-                     </div>
-
-                     <div class="col-12 d-none">
-                       <input type="text" id="cf-botcheck" name="cf-botcheck" value="">
-                     </div>
-
-                     <input type="hidden" name="prefix" value="cf-">
-
-                     <div class="col-12">
-                       <button class="btn btn-soft-white" type="submit">Send Message</button>
-                     </div>
-
-                   </div>
-                 </form>
-                  <div id="status"></div>
-               </div>
-             </div>
-          </div>
-        </div>
-      </section>
-
-    </div>
-
-    <!-- Footer -->
-    <footer class="position-relative py-10 py-lg-12 bg-dark text-gray-500">
-      <div class="container">
-        <div class="row">
-          <div class="col-lg-10 col-xl-12 col-xxl-10 mx-auto text-center">
-            <ul class="list-inline mb-5">
-              <li class="list-inline-item mx-0">
-                <a class="btn btn-icon btn-text-secondary text-gray-400" href="https://t.me/AlkemiNetwork" target="_blank" tabindex="0">
-                  <i class="fab fa-telegram-plane btn-icon-inner"></i>
-                </a>
-              </li>
-              <li class="list-inline-item mx-0">
-                <a class="btn btn-icon btn-text-secondary text-gray-400" href="https://twitter.com/AlkemiNetwork" target="_blank" tabindex="0">
-                  <i class="fab fa-twitter btn-icon-inner"></i>
-                </a>
-              </li>
-              <li class="list-inline-item mx-0">
-                <a class="btn btn-icon btn-text-secondary text-gray-400" href="https://www.linkedin.com/company/alkeminetwork" target="_blank" tabindex="0">
-                  <i class="fab fa-linkedin-in btn-icon-inner"></i>
-                </a>
-              </li>
-              <li class="list-inline-item mx-0">
-                <a class="btn btn-icon btn-text-secondary text-gray-400" href="https://github.com/AlkemiNetwork" target="_blank" tabindex="0">
-                  <i class="fab fa-github btn-icon-inner"></i>
-                </a>
-              </li>
-            </ul>
-            <p class="mb-0">© 2021 Alkemi - All Rights Reserved</p>
-          </div>
-        </div>
-      </div>
-    </footer><!-- footer end -->
-
-    <!-- Fullpage - Social icons -->
-    <nav class="ln-social-icons">
-      <ul class="mx-auto">
-        <li><a href="https://t.me/AlkemiNetwork" target="_blank"><i class="fab fa-telegram-plane"></i></a></li>
-        <li><a href="https://twitter.com/AlkemiNetwork" target="_blank"><i class="fab fa-twitter"></i></a></li>
-        <li><a href="https://www.linkedin.com/company/alkeminetwork" target="_blank"><i class="fab fa-linkedin-in"></i></a></li>
-        <li><a href="https://github.com/AlkemiNetwork" target="_blank"><i class="fab fab fa-github"></i></a></li>
-      </ul>
+     
     </nav>
 
-    <!-- Fullpage - Copyright -->
-    <div class="ln-copyright text-right">
-      <p>© 2021 Alkemi - All Rights Reserved</p>
+    <!-- Button - Back to top -->
+    <a href="#" class="btn-back-to-top btn btn-icon btn-primary shadow-light mb-4 mb-lg-5 mr-4 mr-lg-5" tabindex="-1">
+      <i class="fas fa-chevron-up btn-icon-inner"></i>
+    </a>
+
+    <!-- Home Content -->
+    <div id="home" class="home-content">
+      <div class="overlay overlay-advanced">
+        <div class="overlay-inner overlay-media bg-image-holder bg-cover">
+          <img src="assets/images/photos/1.jpg" alt="background">
+        </div>
+        <div class="overlay-inner bg-primary opacity-90"></div>
+      </div>
+      <div class="home-content-inner">
+
+         <div class="container align-self-center px-lg-8 px-xl-10 py-14 py-lg-10 text-white text-center">
+
+          <h1 class="font-weight-bold" data-aos="fade-up">
+		   CeFi for DeFi 
+          </h1>
+		  <h6 class="lead mb-6" data-aos="fade-up" data-aos-delay="50">Alkemi Ai Builds tools and products that serve as onramps for everyone </br>to participate in decentralized finance.</h6>
+          <a href="#about" class="btn btn-white mb-3 mb-sm-0 mr-sm-3 d-block d-sm-inline-block w-100 w-sm-auto scrollto font-weight-bold" data-aos="fade-up" data-aos-delay="100">Learn more</a>
+        </div>
+    
+      </div>
+      <ul class="list-inline position-absolute bottom-0 left-0 mb-4 mb-lg-5 ml-4 ml-lg-5 zindex-555">
+        <li class="list-inline-item mx-0">
+          <a class="btn btn-sm btn-icon btn-soft-white" href="https://twitter.com/AlkemiNetwork" target="_blank" tabindex="0">
+            <i class="fab fa-twitter btn-icon-inner"></i>
+          </a>
+        </li>
+
+        <li class="list-inline-item mx-0">
+          <a class="btn btn-sm btn-icon btn-soft-white" href="https://www.linkedin.com/company/27204373/" target="_blank tabindex="0">
+            <i class="fab fa-linkedin-in btn-icon-inner"></i>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Side Content -->
+    <div class="side-content">
+      <div class="side-content-inner">
+
+        <section id="about" class="pt-8 pt-lg-10 pb-0">
+          <div class="container px-lg-4 px-xl-10">
+            <div class="row mb-5">
+              <div class="col-lg-10  text-left" data-aos="fade-up">
+                <h2>About Alkemi Ai</h2>
+              </div>
+            </div>
+            <p data-aos="fade-up" data-aos-delay="50">Bridging the currently separated worlds of Centralized and Decentralized Finance. Alkemi Network is building an on-chain liquidity network with a suite of tools and products that serve as onramps for everyone to participate in DeFi.</p>
+          </div>
+        </section>
+
+        <section id="projects" class="pt-8 pt-lg-10 pb-0">
+          <div class="container px-lg-8 px-xl-10">
+            <div class="row mb-5" data-aos="fade-up">
+              <div class="col-lg-10 text-left">
+                <h2>Projects</h2>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-md-6 mb-7" data-aos="fade-up" data-aos-delay="50">
+                <div class="card">
+					<div class="card-body p-6">
+					 <div class="icon icon-boxed icon-4x rounded bg-soft-secondary text-secondary mb-4">
+                 <img src="assets/images/photos/arkana.png" class="card-img" alt="">
+                </div>
+							<h5 class="card-title">Arkana Capital</h5>
+							
+					<p class="card-text">With a focus of taking the complexity out of effective investments in decentralized asset markets, Arkana Capital unlocks DeFi-based returns for investors who are looking to participate in emerging market / high yield return opportunities.</p>
+				<a href="https://arkanacapital.com" target="_blank" class="btn btn-primary btn-sm">Go There</a>
+			</div>
+				</div>
+              </div>
+
+              <div class="col-md-6 mb-7" data-aos="fade-up" data-aos-delay="100">
+                  <div class="card">
+					<div class="card-body p-6">
+						 <div class="icon icon-boxed icon-4x rounded bg-soft-secondary text-secondary mb-4">
+                 <img src="assets/images/photos/alkemi.png" class="card-img" alt="">
+                </div>
+							<h5 class="card-title">Alkemi Network</h5>
+					<p class="card-text">Alkemi Network is a completely decentralized and self governed institution-grade liquidity network that facilitates professional DeFi for financial institutions and individuals who wish to earn yields on their Ethereum-based digital assets.</p>
+				<a href="https://alkemi.network" target="_blank" class="btn btn-primary btn-sm">Go There</a>
+			</div>
+				</div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="team" class="py-8 py-lg-10">
+          <div class="container px-lg-8 px-xl-10">
+            <div class="row mb-5" data-aos="fade-up">
+              <div class="col-lg-10 text-left">
+                <h2 class="mb-2">Alkemi Team</h2>
+                <p class="mb-5">Experienced & distributed team behind Alkemi</p>
+              </div>
+            </div>
+            <div class="row mx-n4 mt-n6" data-aos="fade-up" data-aos-delay="50">
+
+        <div class="col-sm-4 px-4 pt-6 masonry-item web">
+                <a class="card border-0 rounded-3x overflow-hidden shadow-light">
+                  <div class="h--96 position-relative">
+                    <div class="overlay overlay-advanced">
+                      <div class="overlay-inner bg-image-holder bg-cover-team">
+                        <img src="assets/images/photos/ryan.jpg" alt="">
+                      </div>
+                    </div>
+                  </div>
+                  <div class="card-img-overlay">
+                    <div class="card-body bg-white">
+					<h4 class="h5 text-dark mb-0">Ryan Breen</h4>
+                    <p class="small text-uppercase mb-1 text-muted">Founder & CEO</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+            <div class="col-sm-4 px-4 pt-6 masonry-item web">
+                <a class="card border-0 rounded-3x overflow-hidden shadow-light">
+                  <div class="h--96 position-relative">
+                    <div class="overlay overlay-advanced">
+                      <div class="overlay-inner bg-image-holder bg-cover-team">
+                        <img src="assets/images/photos/ben.jpg" alt="">
+                      </div>
+                    </div>
+                  </div>
+                  <div class="card-img-overlay">
+                    <div class="card-body bg-white">
+					<h4 class="h5 text-dark mb-0">Ben Cooper</h4>
+                    <p class="small text-uppercase mb-1 text-muted">Co-founder & CXO</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+
+          <div class="col-sm-4 px-4 pt-6 masonry-item web">
+                <a class="card border-0 rounded-3x overflow-hidden shadow-light">
+                  <div class="h--96 position-relative">
+                    <div class="overlay overlay-advanced">
+                      <div class="overlay-inner bg-image-holder bg-cover-team">
+                        <img src="assets/images/photos/michael.jpg" alt="">
+                      </div>
+                    </div>
+                  </div>
+                  <div class="card-img-overlay">
+                    <div class="card-body bg-white">
+					<h4 class="h5 text-dark mb-0">Michael Nash</h4>
+                    <p class="small text-uppercase mb-1 text-muted">Head of Operations</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+
+               <div class="col-sm-4 px-4 pt-6 masonry-item web">
+                <a class="card border-0 rounded-3x overflow-hidden shadow-light">
+                  <div class="h--96 position-relative">
+                    <div class="overlay overlay-advanced">
+                      <div class="overlay-inner bg-image-holder bg-cover-team">
+                        <img src="assets/images/photos/elliott.jpg" alt="">
+                      </div>
+                    </div>
+                  </div>
+                  <div class="card-img-overlay">
+                    <div class="card-body bg-white">
+					<h4 class="h5 text-dark mb-0">Elliott Brown</h4>
+                    <p class="small text-uppercase mb-1 text-muted">Engineering Manager</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+         <div class="col-sm-4 px-4 pt-6 masonry-item web">
+                <a class="card border-0 rounded-3x overflow-hidden shadow-light">
+                  <div class="h--96 position-relative">
+                    <div class="overlay overlay-advanced">
+                      <div class="overlay-inner bg-image-holder bg-cover-team">
+                        <img src="assets/images/photos/preethi.jpg" alt="">
+                      </div>
+                    </div>
+                  </div>
+                  <div class="card-img-overlay">
+                    <div class="card-body bg-white">
+					<h4 class="h5 text-dark mb-0">Preethi Senthil</h4>
+                    <p class="small text-uppercase mb-1 text-muted">Distributed Systems Engineer</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+
+              <div class="col-sm-4 px-4 pt-6 masonry-item web">
+                <a class="card border-0 rounded-3x overflow-hidden shadow-light">
+                  <div class="h--96 position-relative">
+                    <div class="overlay overlay-advanced">
+                      <div class="overlay-inner bg-image-holder bg-cover-team">
+                        <img src="assets/images/photos/nuno.jpg" alt="">
+                      </div>
+                    </div>
+                  </div>
+                  <div class="card-img-overlay">
+                    <div class="card-body bg-white">
+					<h4 class="h5 text-dark mb-0">Nuno Cervaens</h4>
+                    <p class="small text-uppercase mb-1 text-muted">Backend Engineer</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+
+            </div>
+          </div>
+        </section>
+
+        <section id="contact" class="py-8 py-lg-10 bg-light">
+          <div class="container px-lg-8 px-xl-10">
+            <div class="row mb-8" data-aos="fade-up">
+              <div class="col-lg-10 text-left">
+                <h2>Contact Us</h2>
+                <p class="mb-0">Want to know more about us? Drop us an email and we will get back to you as soon as we can.</p>
+              </div>
+            </div>
+  
+            <div class="contact-form" data-aos="fade-up" data-aos-delay="200">
+              <form class="mb-0" id="cf" name="cf" action="include/sendemail.php" method="post" autocomplete="off">
+                <div class="form-row">
+
+                  <div class="form-process"></div>
+
+                  <div class="col-md-6">
+                    <div class="form-group">
+                      <input type="text" id="cf-name" name="cf-name" placeholder="Enter your name" class="form-control required">
+                    </div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <div class="form-group">
+                      <input type="email" id="cf-email" name="cf-email" placeholder="Enter your email address" class="form-control required">
+                    </div>
+                  </div>
+
+                  <div class="col-12">
+                    <div class="form-group">
+                      <input type="text" id="cf-subject" name="cf-subject" placeholder="Subject (Optional)" class="form-control">
+                    </div>
+                  </div>
+
+                  <div class="col-12 mb-4">
+                    <div class="form-group">
+                      <textarea name="cf-message" id="cf-message" placeholder="Message" class="form-control required" rows="7"></textarea>
+                    </div>
+                  </div>
+
+                  <div class="col-12 d-none">
+                    <input type="text" id="cf-botcheck" name="cf-botcheck" value="" class="form-control" />
+                  </div>
+
+                  <div class="col-12 text-center">
+                    <button class="btn btn-primary" type="submit" id="cf-submit" name="cf-submit">Send Message</button>
+                  </div>
+
+                  <input type="hidden" name="prefix" value="cf-">
+
+                </div>
+              </form>
+              <div class="contact-form-result text-center"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="position-relative py-8 py-lg-10 bg-dark text-gray-500">
+          <div class="container px-xl-10">
+            <div class="row">
+              <div class="col-lg-10 mx-auto text-center">
+                <img src="assets/images/alkemi-logo-white.svg" alt="" class="img-fluid mb-5">
+                <ul class="list-inline mb-8">
+                  <li class="list-inline-item mx-0">
+                    <a class="btn btn-sm btn-icon btn-soft-secondary text-gray-400" href="https://twitter.com/AlkemiNetwork" target="_blank" tabindex="0">
+                      <i class="fab fa-twitter btn-icon-inner"></i>
+                    </a>
+                  </li>
+
+                  <li class="list-inline-item mx-0">
+                    <a class="btn btn-sm btn-icon btn-soft-secondary text-gray-400" href="https://www.linkedin.com/company/27204373/" target="_blank" tabindex="0">
+                      <i class="fab fa-linkedin-in btn-icon-inner"></i>
+                    </a>
+                  </li>
+                </ul>
+                <p class="mb-0">Copyright ©Alkemi Ai 2022. All rights reserved.</p>
+              </div>
+            </div>
+          </div>
+        </footer>
+
+      </div>
     </div>
 
     <!-- Libs JS -->
     <script src="assets/vendor/jquery/dist/jquery.min.js"></script>
     <script src="assets/vendor/popper.js/dist/popper.min.js"></script>
     <script src="assets/vendor/bootstrap/dist/js/bootstrap.min.js"></script>
-    <script src="assets/vendor/fullPage.js/dist/scrolloverflow.min.js"></script>
-    <script src="assets/vendor/fullPage.js/dist/jquery.fullpage.min.js"></script>
-    <script src="assets/vendor/waypoints/lib/jquery.waypoints.min.js"></script>
-    <script src="assets/vendor/jquery-smooth-scroll/jquery.smooth-scroll.min.js"></script>
     <script src="assets/vendor/jquery-validation/dist/jquery.validate.min.js"></script>
     <script src="assets/vendor/jquery-form/dist/jquery.form.min.js"></script>
-    <script src="assets/vendor/granim.js/dist/granim.min.js"></script>
-
+    <script src="assets/vendor/featherlight/featherlight.min.js"></script>
+    <script src="assets/vendor/featherlight/jquery.detect_swipe.js"></script>
+    <script src="assets/vendor/featherlight/featherlight.gallery.min.js"></script>
+    <script src="assets/vendor/jquery.scrollTo/jquery.scrollTo.min.js"></script>
+    <script src="assets/vendor/vegas/vegas.min.js"></script>
+    <script src="assets/vendor/jQuery.countdown/dist/jquery.countdown.min.js"></script>
+    <script src="assets/vendor/typed.js/typed.min.js"></script>
+    <script src="assets/vendor/aos/dist/aos.js"></script>
 
     <!-- Theme JS -->
     <script src="assets/js/main.js"></script>

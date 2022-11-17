@@ -14,15 +14,15 @@ require 'phpmailer/src/PHPMailer.php';
 $recipients = array();
 
 $recipients[] = array(
-	'email' => 'hello@alkemi.ai',
-	'name' => 'Alkemi'
+	'email' => '',
+	'name' => ''
 );
 
 
 // Set the sender email address here
 $sender = array(
-	'email' => 'hello@alkemi.ai',
-	'name' => 'Alkemi'
+	'email' => 'donotreply@mywebsite.com',
+	'name' => 'Company Name'
 );
 
 
@@ -33,6 +33,10 @@ $recaptcha_secret = '';
 // PHPMailer Initialization
 $mail = new PHPMailer();
 
+// If you intend you use SMTP, add your SMTP Code after this Line
+
+
+// End of SMTP
 
 
 // Form Messages
@@ -51,7 +55,7 @@ if( $_SERVER['REQUEST_METHOD'] == 'POST' ) {
 	$prefix    = !empty( $_POST['prefix'] ) ? $_POST['prefix'] : '';
 	$submits   = $_POST;
 	$botpassed = false;
-
+	
 	$message_form                 = !empty( $submits['message'] ) ? $submits['message'] : array();
 	$message['success']           = !empty( $message_form['success'] ) ? $message_form['success'] : $message['success'];
 	$message['error']             = !empty( $message_form['error'] ) ? $message_form['error'] : $message['error'];
