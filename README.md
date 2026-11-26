@@ -1,83 +1,34 @@
-# Alkemi | Main Website
+# Alkemi Network Website (v1)
 
-![Version](https://img.shields.io/badge/Version-1.0.0-blue.svg?cacheSeconds=2592000) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) ![API](https://img.shields.io/website?down_color=red&down_message=offline&label=Website&up_color=green&up_message=online&url=https%3A%2F%2Falkemi.network) ![Documentation](https://img.shields.io/badge/Documentation-no-red.svg)
+> Original Alkemi Network marketing site and press kit (2018–2020). HTML · CSS · JavaScript · Docker/Nginx.
 
-[![Twitter: AlkemiOfficial](https://img.shields.io/twitter/follow/AlkemiOfficial.svg?style=social)](https://twitter.com/AlkemiOfficial)
+<p>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+</p>
+
+The first Alkemi Network website, with a press kit (brand guidelines, logos, team photos) and contact and newsletter forms. It's served from an Nginx Docker image.
+
+## How it works
+
+- `newsite/` holds the main site, `press/` the press kit, and the root `index.html` is the landing page.
+
+## Stack
+
+HTML5, CSS3, JavaScript, Nginx, Docker
+
+## Running locally
+
+```bash
+docker build -t alkemi-site . && docker run -p 8080:80 alkemi-site
+```
+
+## Credits
+
+Built by Ben Cooper and me (2018–2020).
 
 ---
-
-## Website Overview
-
-
-
----
-
-## Latest Deployment URLS
-
-- [Production](https://alkemi.network/)
-- [Staging](https://staging.alkemi.network)
-- [Service Status](https://status.alkemi.tech/service/website)
-
-## Usage
-
-### To Build
-
-    docker build
-
-### To Run
-
-    docker run
-
-### To Test
-
-    go test bitbucket.org/project-alkemi/switch-board-service/test/switch-board-service
-
-## Author
-
-👤 **Alkemi**
-
-- Website: <https://alkemi.network>
-- Twitter: [@AlkemiOfficial](https://twitter.com/AlkemiOfficial)
-- Github: [@project-alkemi](https://github.com/project-alkemi)
-
-## Issues
-
-Feel free to check [issues page](https://alkemi.atlassian.net/jira/software/projects/CD/boards/4).
-
-If you come across an issue with the Alkemi Network Website, do a search in the [Issues]() tab of this repo to make sure it hasn't been reported before. Follow these steps to help us prevent duplicate issues and unnecessary notifications going to the many people watching this repo:
-
-- If the issue you found has been reported and is still open, and the details match your issue, give a "thumbs up" to the relevant posts in the issue thread to signal that you have the same issue. No further action is required on your part.
-- If the issue you found has been reported and is still open, but the issue is missing some details, you can add a comment to the issue thread describing the additional details.
-- If the issue you found has been reported but has been closed, you can comment on the closed issue thread and ask to have the issue reopened because you are still experiencing the issue. Alternatively, you can open a new issue, reference the closed issue by number or link, and state that you are still experiencing the issue. Provide any additional details in your post so we can better understand the issue and how to fix it.
-
-## 🤝 Contributing
-
-Contributions, issues and feature requests are welcome! Please be sure to abide by our [Code Of Conduct](CODE_OF_CONDUCT.md)
-
-## 📝 License
-
-Copyright © 2020 [Alkemi Network](https://github.com/project-alkemi).
-
-This project is [MIT](https://opensource.org/licenses/MIT) licensed.
-
-    MIT License
-
-    Copyright (c) 2020 Alkemi
-
-    Permission is hereby granted, free of charge, to any person obtaining a copy
-    of this software and associated documentation files (the "Software"), to deal
-    in the Software without restriction, including without limitation the rights
-    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-    copies of the Software, and to permit persons to whom the Software is
-    furnished to do so, subject to the following conditions:
-
-    The above copyright notice and this permission notice shall be included in all
-    copies or substantial portions of the Software.
-
-    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-    SOFTWARE.
+<sub>Part of <a href="https://github.com/warbuxx87">Ryan Breen's</a> work · <a href="https://www.linkedin.com/in/breen-ryan/">LinkedIn</a></sub>
